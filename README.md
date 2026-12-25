@@ -1,141 +1,199 @@
-# 💰 Personal Finance AI Agent
+# 💰 FinSight AI – Agentic Personal Finance Assistant
 
-An interactive, production-ready, and modular **Personal Finance AI Agent** built using **Python, Pandas, Matplotlib, Streamlit, LangChain, and Google Gemini API**.
+**Turning financial data into intelligent decisions.**
 
-This application allows users to upload their transaction history (CSV), auto-categorize transactions using robust keywords and AI, manage monthly budgets, analyze spending trends, predict future expenses, and chat with a specialized **LangChain AI Financial Advisor** powered by **Google Gemini API**.
+FinSight AI is an Agentic AI-powered personal finance assistant built using Python, Pandas, LangChain, Streamlit, and Google Gemini.
+
+It helps users understand their financial activity by analyzing income, expenses, investments, and spending patterns. Users can upload transaction data in CSV format and ask questions in natural language. The AI agent selects relevant financial tools, performs data-driven calculations, and provides clear financial insights.
 
 ---
 
 ## ✨ Key Features
 
-* **Data Ingestion & Cleaning**: Automatically recognizes, validates, and cleans columns (Date, Description, Amount) from any generic bank CSV.
-* **Auto-Categorization**: Instantly labels transactions (Food & Dining, Transport, Shopping, Bills & Utilities, Entertainment, Healthcare, Education, Income) using rule-based parsing, with the option to manually edit categories dynamically.
-* **Budget Tracking & Alerts**: Track spending progress and display clear visual alerts (Normal, Warning, Critical) when categories exceed configured thresholds.
-* **Financial Dashboards**: Clean Matplotlib visualizations including a category expense donut chart, monthly income vs. expense trend lines, and budget limit bars.
-* **LangChain AI Chatbot**: Chat directly with a Gemini AI financial agent about your transactions. The agent has context memory, allowing you to ask follow-up questions like *"Why was my bills category so high?"* or *"How can I save $200 next month?"*
-* **Budget Planner & AI Forecasting**: Computes statistical next-month spending predictions using weighted historical trends, with AI-generated breakdown explanations and personalized savings plans.
-* **Transaction Explorer**: Search, filter by date ranges, filter by multiple categories, and edit transaction categories in real-time.
-* **Report Exporter**: Download a formal PDF financial analysis report (containing tables, budget breach details, and AI advice) or download the cleaned CSV.
+- **Financial Dashboard:** View total income, consumption expenses, investment contributions, total outflow, and net cash flow.
+- **AI Financial Assistant:** Ask questions about your financial data using natural language.
+- **Agentic AI Workflow:** The Gemini-powered agent selects and uses Python tools to answer financial questions.
+- **Spending Analysis:** Identify major spending categories and understand where your money goes.
+- **Transaction Explorer:** Search and analyze transactions by category and description.
+- **Savings Recommendations:** Get suggestions based on your spending patterns.
+- **Expense Forecasting:** Estimate upcoming expenses using historical spending trends.
+- **Data Visualization:** Explore financial patterns through charts and graphs.
+- **CSV Support:** Upload transaction datasets or use the included sample dataset.
 
 ---
 
-## 🛠️ Project Structure
+## 🤖 How the AI Agent Works
+
+FinSight AI follows an agent-based workflow:
+
+1. **User Query:** The user asks a financial question in plain English.
+2. **Understanding:** Google Gemini interprets the question.
+3. **Tool Selection:** The AI agent selects the appropriate Python financial tool.
+4. **Data Processing:** The selected tool analyzes transaction data using Pandas.
+5. **Response Generation:** The agent explains the calculated results in natural language.
+
+This approach combines the reasoning capabilities of an LLM with Python-based calculations to provide more reliable financial analysis.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Core application development |
+| Pandas | Transaction processing and financial analysis |
+| NumPy | Numerical operations |
+| Matplotlib | Financial charts and visualization |
+| Streamlit | Interactive web dashboard |
+| LangChain | Agent creation and tool integration |
+| Google Gemini API | Natural-language understanding and AI insights |
+| FPDF | PDF report generation |
+
+---
+
+## 📂 Project Structure
 
 ```text
-Personal-Finance-AI-Agent/
+FinSight-AI/
 │
-├── 📄 app.py
-│   └── Streamlit Web App UI, dashboard layout & state management
+├── app.py
+│   └── Streamlit application and dashboard
 │
-├── ⚙️ preprocess.py
-│   └── Data ingestion, validation, cleaning & auto-categorization
+├── agent.py
+│   └── Gemini-powered AI agent and forecasting logic
 │
-├── 🤖 agent.py
-│   └── LangChain Gemini LLM client, financial prompts & AI predictions
+├── tools.py
+│   └── Financial analysis tools used by the AI agent
 │
-├── 📊 utils.py
-│   └── Data visualization, PDF report generation & mock CSV generator
+├── prompt.py
+│   └── AI agent instructions and financial guidelines
 │
-├── 📦 requirements.txt
-│   └── Required Python package dependencies
+├── preprocess.py
+│   └── Transaction data preprocessing
 │
-├── 🔐 .env.example
-│   └── Environment variable configuration template
+├── utils.py
+│   └── Supporting functions and report generation
 │
-└── 📖 README.md
-    └── Project documentation & setup instructions
+├── requirements.txt
+│   └── Required Python dependencies
+│
+├── finpilot_realistic_transactions_2026.csv
+│   └── Sample financial transaction dataset
+│
+├── improve_dataset.py
+│   └── Dataset preparation script
+│
+├── .gitignore
+│   └── Files excluded from Git tracking
+│
+└── README.md
+    └── Project documentation
 ```
 
 ---
 
-## 💻 Technology Stack
-
-| Technology              | Purpose                                                        |
-| ----------------------- | -------------------------------------------------------------- |
-| 🐍 **Python**           | Core programming language and application logic                |
-| 🐼 **Pandas**           | Data loading, cleaning, processing and financial analysis      |
-| 🔢 **NumPy**            | Numerical operations and statistical calculations              |
-| 📈 **Seaborn**          | Data visualization and analytical charts                       |
-| 📊 **Matplotlib**       | Financial dashboards and visual reports                        |
-| 🎨 **Streamlit**        | Interactive web application and dashboard                      |
-| 🔗 **LangChain**        | AI agent framework, prompt handling and conversational context |
-| ✨ **Google Gemini API** | AI-powered financial advice, analysis and insights             |
-
----
-
-## 🚀 Setup Guide
+## 🚀 Getting Started
 
 ### 1. Prerequisites
 
-Ensure you have **Python 3.9 to 3.12** installed on your system.
+- Python 3.14.7
+- Google Gemini API key
+- Git
 
-### 2. Create a Virtual Environment
+### 2. Clone the Repository
+
+```bash
+git clone https://github.com/Ruhani49/FinSight-AI-Agentic-Personal-Finance-Assistant.git
+cd FinSight-AI-Agentic-Personal-Finance-Assistant
+```
+
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-**macOS/Linux:**
-
-```bash
-source venv/bin/activate
-```
-
-**Windows PowerShell:**
+Activate it on Windows PowerShell:
 
 ```powershell
-.\venv\Scripts\Activate.ps1
+venv\Scripts\activate
 ```
 
-### 3. Install Dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 4. Setup Environment Variables
+### 5. Configure the API Key
 
-Duplicate `.env.example` to `.env`:
+Create a `.env` file in the project directory:
 
-```bash
-cp .env.example .env
+```env
+GOOGLE_API_KEY=your_gemini_api_key
 ```
 
-Provide your `GOOGLE_API_KEY` in `.env` or input it in the Streamlit sidebar text field.
+Replace the placeholder with your own Google Gemini API key.
 
----
+**Important:** Never upload your `.env` file or API key to GitHub.
 
-## ▶️ Running the Application
-
-Launch the Streamlit dashboard:
+### 6. Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-This will start the local server and open the application in your browser (typically at `http://localhost:8501`).
+The application will open in your browser, usually at:
+
+`http://localhost:8501`
 
 ---
 
-## 🔄 How It Works
+## 💬 Example Questions
 
-The Personal Finance AI Agent follows a simple workflow to turn raw transaction data into meaningful financial insights:
+You can interact with the AI assistant using questions such as:
 
-### 1. 📂 Upload a Finance Dataset
-Upload your personal finance or bank transaction history in **CSV format** through the Streamlit interface.
-
-### 2. 🔍 Automatic Detection & Categorization
-The system automatically detects and validates the important columns in your dataset and categorizes transactions into relevant financial categories.
-
-### 3. 📊 Get Financial Reports & Analysis
-Once your data is processed, the dashboard provides financial reports and visual analysis.
-
-### 4. 💬 Ask Questions to the AI Agent
-Use the integrated **LangChain + Google Gemini AI Financial Advisor** to ask questions about your finances.
-
-### 5. 🧠 Get AI-Powered Financial Insights
-The AI agent analyzes your processed financial data and provides personalized insights
-
+- What is my total income and total expenditure?
+- Which category has the highest spending?
+- Show me my five largest expenses.
+- How much did I spend on shopping?
+- What was my net cash flow in August?
+- How much have I invested through monthly contributions?
+- Give me suggestions to improve my savings.
+- Forecast my upcoming monthly expenses.
 
 ---
-Made with using **Python, Streamlit, LangChain & Google Gemini**   
+
+## 📊 Sample Dataset
+
+The project includes a realistic sample transaction dataset containing:
+
+- Income transactions
+- Everyday expenses
+- Housing and utility payments
+- Shopping and travel expenses
+- Healthcare expenses
+- Savings and investment contributions
+
+The dataset can be used to explore the dashboard and test the AI assistant without uploading personal financial records.
+
+---
+
+## 🔐 Data Privacy
+
+- API credentials are stored locally in a `.env` file.
+- The `.env` file is excluded from Git tracking.
+- Users can test the application with the included sample dataset.
+- Avoid uploading sensitive banking information to untrusted environments.
+
+---
+
+## 🎯 Project Objective
+
+FinSight AI demonstrates how Agentic AI can work with Python-based data analysis tools to transform raw financial transaction data into meaningful insights.
+
+The project combines LLM-powered interaction, tool selection, statistical analysis, and interactive visualization in one application.
+
+---
+
+**Built with Python, Pandas, LangChain, Google Gemini, and Streamlit.**
