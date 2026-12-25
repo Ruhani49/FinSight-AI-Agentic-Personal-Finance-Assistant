@@ -1,0 +1,1343 @@
+Date,Description,Amount,Category
+2026-01-01,Cafe coffee and snacks,331.84,Food & Dining
+2026-01-01,Grocery store - weekly household shopping,1748.62,Food & Dining
+2026-01-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-01-01,Personal accessories purchase,1060.78,Shopping
+2026-01-01,Salon and grooming,357.01,Personal Care
+2026-01-01,Vehicle parking fee,69.74,Transport
+2026-01-02,Fitness class payment,790.97,Personal Care
+2026-01-02,Food delivery order,378.92,Food & Dining
+2026-01-02,Grocery store - weekly household shopping,1004.86,Food & Dining
+2026-01-02,Movie tickets,437.43,Entertainment
+2026-01-03,Bakery and dairy purchase,217.01,Food & Dining
+2026-01-03,Cafe coffee and snacks,398.3,Food & Dining
+2026-01-03,Doctor consultation,618.53,Healthcare
+2026-01-03,House rent payment,15500.0,Housing
+2026-01-03,Online clothing purchase,3390.18,Shopping
+2026-01-04,Household items - online marketplace,1343.77,Shopping
+2026-01-04,Restaurant dinner,1135.37,Food & Dining
+2026-01-04,Weekend activity,430.89,Entertainment
+2026-01-05,Fresh vegetables and fruits market,813.36,Food & Dining
+2026-01-05,Fresh vegetables and fruits market,695.45,Food & Dining
+2026-01-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-01-05,Skincare and toiletries,513.04,Personal Care
+2026-01-05,Vehicle parking fee,47.77,Transport
+2026-01-06,Footwear store purchase,1547.83,Shopping
+2026-01-07,Cafe coffee and snacks,378.34,Food & Dining
+2026-01-07,Cooking gas cylinder,1124.73,Bills & Utilities
+2026-01-07,Lunch near office,197.13,Food & Dining
+2026-01-07,Mobile postpaid bill - Jio,499.0,Bills & Utilities
+2026-01-07,Technical reference book,1144.5,Education
+2026-01-07,Weekend activity,504.35,Entertainment
+2026-01-08,Bakery and dairy purchase,469.96,Food & Dining
+2026-01-08,Books and stationery,591.29,Education
+2026-01-08,Skincare and toiletries,400.3,Personal Care
+2026-01-08,Weekend trip expenses,2313.39,Travel
+2026-01-09,Food delivery order,350.35,Food & Dining
+2026-01-09,Salon and grooming,584.2,Personal Care
+2026-01-09,Technical reference book,779.6,Education
+2026-01-10,Electricity bill payment,1328.0,Bills & Utilities
+2026-01-11,Cab ride - app-based taxi,239.09,Transport
+2026-01-11,Personal accessories purchase,260.96,Shopping
+2026-01-11,Weekend trip expenses,3153.83,Travel
+2026-01-12,Fresh vegetables and fruits market,477.96,Food & Dining
+2026-01-12,Grocery store - weekly household shopping,823.39,Food & Dining
+2026-01-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-01-12,Technical reference book,488.26,Education
+2026-01-13,Doctor consultation,827.77,Healthcare
+2026-01-13,Pharmacy medicine purchase,879.03,Healthcare
+2026-01-13,Technical reference book,552.88,Education
+2026-01-14,Diagnostic laboratory test,511.75,Healthcare
+2026-01-14,Electronics accessories,1407.87,Shopping
+2026-01-14,Grocery store - weekly household shopping,1610.04,Food & Dining
+2026-01-14,Music subscription - Spotify,119.0,Entertainment
+2026-01-14,Restaurant dinner,1519.31,Food & Dining
+2026-01-14,Salon and grooming,309.99,Personal Care
+2026-01-15,Cab ride - app-based taxi,552.79,Transport
+2026-01-15,Food delivery order,337.95,Food & Dining
+2026-01-15,Household items - online marketplace,994.16,Shopping
+2026-01-15,Petrol pump payment,738.53,Transport
+2026-01-15,Salon and grooming,497.08,Personal Care
+2026-01-15,Technical reference book,710.04,Education
+2026-01-16,Gaming subscription,250.36,Entertainment
+2026-01-16,Home maintenance supplies,861.87,Bills & Utilities
+2026-01-16,Salon and grooming,305.67,Personal Care
+2026-01-17,Cooking gas cylinder,1034.41,Bills & Utilities
+2026-01-17,Home maintenance supplies,573.42,Bills & Utilities
+2026-01-17,Skincare and toiletries,954.34,Personal Care
+2026-01-17,Water utility bill,274.81,Bills & Utilities
+2026-01-18,Cab ride - app-based taxi,352.24,Transport
+2026-01-18,Monthly health insurance premium,1850.0,Healthcare
+2026-01-18,Online learning course subscription,1658.59,Education
+2026-01-18,Online learning course subscription,1100.61,Education
+2026-01-18,Pharmacy medicine purchase,640.93,Healthcare
+2026-01-18,Salon and grooming,374.53,Personal Care
+2026-01-18,Salon and grooming,282.88,Personal Care
+2026-01-19,Fresh vegetables and fruits market,481.12,Food & Dining
+2026-01-19,Intercity train ticket,1252.0,Travel
+2026-01-19,Skincare and toiletries,290.3,Personal Care
+2026-01-20,Food delivery order,825.47,Food & Dining
+2026-01-20,Personal accessories purchase,1118.49,Shopping
+2026-01-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-01-21,Lunch near office,153.99,Food & Dining
+2026-01-21,Salon and grooming,687.69,Personal Care
+2026-01-21,Supermarket household groceries,1451.7,Food & Dining
+2026-01-22,Cab ride - app-based taxi,238.15,Transport
+2026-01-22,Food delivery order,732.33,Food & Dining
+2026-01-22,Salon and grooming,636.77,Personal Care
+2026-01-23,Skincare and toiletries,711.16,Personal Care
+2026-01-24,Auto rickshaw fare,76.53,Transport
+2026-01-24,Books and stationery,595.21,Education
+2026-01-24,Grocery store - weekly household shopping,2128.41,Food & Dining
+2026-01-24,Personal accessories purchase,886.86,Shopping
+2026-01-24,Petrol pump payment,1405.57,Transport
+2026-01-24,Skincare and toiletries,1075.93,Personal Care
+2026-01-24,Weekend activity,273.55,Entertainment
+2026-01-25,Cab ride - app-based taxi,234.12,Transport
+2026-01-25,Food delivery order,553.77,Food & Dining
+2026-01-25,Footwear store purchase,2657.83,Shopping
+2026-01-25,Movie tickets,302.13,Entertainment
+2026-01-26,Bakery and dairy purchase,477.57,Food & Dining
+2026-01-26,Cafe coffee and snacks,431.26,Food & Dining
+2026-01-26,Doctor consultation,560.08,Healthcare
+2026-01-26,Lunch near office,245.64,Food & Dining
+2026-01-26,Lunch near office,169.14,Food & Dining
+2026-01-26,Water utility bill,430.16,Bills & Utilities
+2026-01-27,Books and stationery,707.15,Education
+2026-01-27,Restaurant dinner,1186.55,Food & Dining
+2026-01-28,Cooking gas cylinder,966.26,Bills & Utilities
+2026-01-28,Dental care appointment,1982.68,Healthcare
+2026-01-28,Fresh vegetables and fruits market,515.88,Food & Dining
+2026-01-28,Hotel booking,5570.51,Travel
+2026-01-28,Metro card recharge,577.89,Transport
+2026-01-28,Movie tickets,855.82,Entertainment
+2026-01-28,Supermarket household groceries,1655.42,Food & Dining
+2026-02-01,Cab ride - app-based taxi,467.71,Transport
+2026-02-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-02-01,Skincare and toiletries,274.38,Personal Care
+2026-02-01,Vehicle parking fee,107.71,Transport
+2026-02-02,Restaurant dinner,820.32,Food & Dining
+2026-02-02,Vehicle parking fee,86.39,Transport
+2026-02-03,Cab ride - app-based taxi,494.4,Transport
+2026-02-03,Dental care appointment,1847.99,Healthcare
+2026-02-03,Fitness class payment,686.66,Personal Care
+2026-02-03,House rent payment,15500.0,Housing
+2026-02-03,Lunch near office,150.45,Food & Dining
+2026-02-03,Metro card recharge,400.35,Transport
+2026-02-04,Doctor consultation,978.83,Healthcare
+2026-02-05,Department store purchase,507.22,Shopping
+2026-02-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-02-06,Electronics accessories,1273.66,Shopping
+2026-02-06,Petrol pump payment,1380.51,Transport
+2026-02-07,Department store purchase,770.3,Shopping
+2026-02-07,Food delivery order,624.72,Food & Dining
+2026-02-07,Food delivery order,383.99,Food & Dining
+2026-02-07,Food delivery order,496.75,Food & Dining
+2026-02-07,Fresh vegetables and fruits market,818.55,Food & Dining
+2026-02-07,Grocery store - weekly household shopping,2121.9,Food & Dining
+2026-02-07,Mobile postpaid bill - Jio,399.0,Bills & Utilities
+2026-02-08,Diagnostic laboratory test,794.6,Healthcare
+2026-02-08,Event or concert ticket,670.36,Entertainment
+2026-02-08,Fresh vegetables and fruits market,333.02,Food & Dining
+2026-02-08,Hotel booking,5943.67,Travel
+2026-02-08,Salon and grooming,755.97,Personal Care
+2026-02-08,Supermarket household groceries,795.41,Food & Dining
+2026-02-09,Books and stationery,538.08,Education
+2026-02-09,Bus pass recharge,350.0,Transport
+2026-02-09,Cab ride - app-based taxi,565.13,Transport
+2026-02-09,Food delivery order,730.81,Food & Dining
+2026-02-09,Footwear store purchase,1776.46,Shopping
+2026-02-09,Weekend activity,845.41,Entertainment
+2026-02-10,Cafe coffee and snacks,249.92,Food & Dining
+2026-02-10,Electricity bill payment,1663.0,Bills & Utilities
+2026-02-10,Grocery store - weekly household shopping,907.18,Food & Dining
+2026-02-10,Lunch near office,238.36,Food & Dining
+2026-02-11,Household items - online marketplace,1183.49,Shopping
+2026-02-12,Bus pass recharge,438.8,Transport
+2026-02-12,Bus pass recharge,442.64,Transport
+2026-02-12,Household items - online marketplace,261.5,Shopping
+2026-02-12,Salon and grooming,566.91,Personal Care
+2026-02-12,Skincare and toiletries,277.1,Personal Care
+2026-02-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-02-13,Auto rickshaw fare,194.63,Transport
+2026-02-13,Electronics accessories,1142.48,Shopping
+2026-02-14,Auto rickshaw fare,153.1,Transport
+2026-02-14,Cooking gas cylinder,960.34,Bills & Utilities
+2026-02-14,Exam preparation material,851.21,Education
+2026-02-14,Fitness class payment,840.21,Personal Care
+2026-02-14,Fresh vegetables and fruits market,343.92,Food & Dining
+2026-02-14,Music subscription - Spotify,119.0,Entertainment
+2026-02-15,Department store purchase,1044.5,Shopping
+2026-02-15,Food delivery order,733.18,Food & Dining
+2026-02-15,Lunch near office,127.14,Food & Dining
+2026-02-15,Personal accessories purchase,580.38,Shopping
+2026-02-15,Personal accessories purchase,1121.19,Shopping
+2026-02-16,Cab ride - app-based taxi,514.14,Transport
+2026-02-16,Dental care appointment,1071.87,Healthcare
+2026-02-16,Department store purchase,1792.71,Shopping
+2026-02-16,Gaming subscription,294.42,Entertainment
+2026-02-16,Grocery store - weekly household shopping,1029.51,Food & Dining
+2026-02-17,Diagnostic laboratory test,1155.9,Healthcare
+2026-02-17,Technical reference book,752.27,Education
+2026-02-18,Cab ride - app-based taxi,639.78,Transport
+2026-02-18,Food delivery order,669.62,Food & Dining
+2026-02-18,Gaming subscription,369.06,Entertainment
+2026-02-18,Monthly health insurance premium,1850.0,Healthcare
+2026-02-18,Skincare and toiletries,944.12,Personal Care
+2026-02-19,Bus pass recharge,319.42,Transport
+2026-02-19,Emergency home appliance repair,12800.0,Bills & Utilities
+2026-02-19,Fresh vegetables and fruits market,727.74,Food & Dining
+2026-02-20,Event or concert ticket,1059.32,Entertainment
+2026-02-20,Lunch near office,161.08,Food & Dining
+2026-02-20,Lunch near office,246.91,Food & Dining
+2026-02-20,Petrol pump payment,1069.09,Transport
+2026-02-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-02-20,Vehicle parking fee,148.55,Transport
+2026-02-21,Cab ride - app-based taxi,486.02,Transport
+2026-02-21,Department store purchase,2288.18,Shopping
+2026-02-21,Fresh vegetables and fruits market,718.74,Food & Dining
+2026-02-21,Online clothing purchase,1975.17,Shopping
+2026-02-22,Event or concert ticket,1565.49,Entertainment
+2026-02-22,Lunch near office,218.38,Food & Dining
+2026-02-22,Metro card recharge,394.43,Transport
+2026-02-24,Cafe coffee and snacks,233.6,Food & Dining
+2026-02-24,Department store purchase,2096.03,Shopping
+2026-02-24,Gaming subscription,441.36,Entertainment
+2026-02-24,Supermarket household groceries,1864.04,Food & Dining
+2026-02-24,Weekend activity,663.8,Entertainment
+2026-02-25,Bakery and dairy purchase,139.22,Food & Dining
+2026-02-25,Books and stationery,258.46,Education
+2026-02-25,Department store purchase,439.06,Shopping
+2026-02-25,Diagnostic laboratory test,1400.65,Healthcare
+2026-02-25,Lunch near office,177.9,Food & Dining
+2026-02-26,Bus pass recharge,507.12,Transport
+2026-02-26,Cab ride - app-based taxi,390.92,Transport
+2026-02-26,Cafe coffee and snacks,452.61,Food & Dining
+2026-02-26,Food delivery order,373.43,Food & Dining
+2026-02-26,Intercity train ticket,1248.81,Travel
+2026-02-26,Lunch near office,221.26,Food & Dining
+2026-02-27,Electronics accessories,879.42,Shopping
+2026-02-27,Electronics accessories,1570.16,Shopping
+2026-02-27,Electronics accessories,1769.79,Shopping
+2026-02-27,Exam preparation material,865.55,Education
+2026-02-27,Lunch near office,270.69,Food & Dining
+2026-02-27,Restaurant dinner,1676.36,Food & Dining
+2026-02-28,Grocery store - weekly household shopping,1041.34,Food & Dining
+2026-03-01,Gaming subscription,434.54,Entertainment
+2026-03-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-03-01,Online clothing purchase,2913.91,Shopping
+2026-03-01,Vehicle parking fee,62.06,Transport
+2026-03-02,Dental care appointment,1983.05,Healthcare
+2026-03-02,Gaming subscription,397.13,Entertainment
+2026-03-02,Technical reference book,1020.32,Education
+2026-03-03,Fitness class payment,1101.26,Personal Care
+2026-03-03,Freelance website project payment,8328.0,Income
+2026-03-03,House rent payment,15500.0,Housing
+2026-03-04,Auto rickshaw fare,111.0,Transport
+2026-03-04,Cooking gas cylinder,1015.36,Bills & Utilities
+2026-03-04,Event or concert ticket,1798.48,Entertainment
+2026-03-04,Home maintenance supplies,290.38,Bills & Utilities
+2026-03-05,Bakery and dairy purchase,257.43,Food & Dining
+2026-03-05,Cafe coffee and snacks,439.41,Food & Dining
+2026-03-05,Cooking gas cylinder,1014.2,Bills & Utilities
+2026-03-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-03-05,Lunch near office,135.13,Food & Dining
+2026-03-05,Salon and grooming,430.23,Personal Care
+2026-03-05,Vehicle parking fee,90.99,Transport
+2026-03-05,Weekend activity,1164.75,Entertainment
+2026-03-06,Home maintenance supplies,450.65,Bills & Utilities
+2026-03-07,Dental care appointment,1791.98,Healthcare
+2026-03-07,Electronics accessories,589.46,Shopping
+2026-03-07,Mobile postpaid bill - Jio,399.0,Bills & Utilities
+2026-03-07,Restaurant dinner,1512.42,Food & Dining
+2026-03-08,Auto rickshaw fare,197.39,Transport
+2026-03-08,Cafe coffee and snacks,325.85,Food & Dining
+2026-03-08,Personal accessories purchase,607.99,Shopping
+2026-03-08,Technical reference book,442.09,Education
+2026-03-09,Cooking gas cylinder,1017.37,Bills & Utilities
+2026-03-09,Event or concert ticket,1561.7,Entertainment
+2026-03-09,Petrol pump payment,1720.77,Transport
+2026-03-10,Auto rickshaw fare,237.65,Transport
+2026-03-10,Department store purchase,662.82,Shopping
+2026-03-10,Electricity bill payment,1309.0,Bills & Utilities
+2026-03-10,Footwear store purchase,2219.57,Shopping
+2026-03-10,Footwear store purchase,2062.32,Shopping
+2026-03-11,Fresh vegetables and fruits market,438.71,Food & Dining
+2026-03-11,Online clothing purchase,841.62,Shopping
+2026-03-11,Water utility bill,381.57,Bills & Utilities
+2026-03-12,Cab ride - app-based taxi,322.12,Transport
+2026-03-12,Grocery store - weekly household shopping,854.3,Food & Dining
+2026-03-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-03-13,Bus pass recharge,375.54,Transport
+2026-03-14,Grocery store - weekly household shopping,846.48,Food & Dining
+2026-03-14,Intercity train ticket,2194.65,Travel
+2026-03-14,Music subscription - Spotify,119.0,Entertainment
+2026-03-15,Bakery and dairy purchase,191.25,Food & Dining
+2026-03-15,Dental care appointment,1382.24,Healthcare
+2026-03-15,Department store purchase,527.12,Shopping
+2026-03-15,Exam preparation material,836.77,Education
+2026-03-15,Grocery store - weekly household shopping,2043.31,Food & Dining
+2026-03-15,Home maintenance supplies,1069.37,Bills & Utilities
+2026-03-15,Restaurant dinner,1702.36,Food & Dining
+2026-03-15,Salon and grooming,591.87,Personal Care
+2026-03-15,Supermarket household groceries,1912.02,Food & Dining
+2026-03-15,Water utility bill,413.62,Bills & Utilities
+2026-03-16,Event or concert ticket,2328.1,Entertainment
+2026-03-16,Exam preparation material,1073.7,Education
+2026-03-16,Food delivery order,523.31,Food & Dining
+2026-03-16,Grocery store - weekly household shopping,1121.77,Food & Dining
+2026-03-16,Skincare and toiletries,558.71,Personal Care
+2026-03-18,Lunch near office,262.71,Food & Dining
+2026-03-18,Monthly health insurance premium,1850.0,Healthcare
+2026-03-18,Vehicle parking fee,136.11,Transport
+2026-03-19,Bus pass recharge,334.29,Transport
+2026-03-19,Food delivery order,831.36,Food & Dining
+2026-03-20,Cab ride - app-based taxi,394.77,Transport
+2026-03-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-03-21,Books and stationery,663.75,Education
+2026-03-21,Bus pass recharge,324.24,Transport
+2026-03-21,Cafe coffee and snacks,353.15,Food & Dining
+2026-03-21,Lunch near office,290.83,Food & Dining
+2026-03-21,Restaurant dinner,1003.47,Food & Dining
+2026-03-21,Skincare and toiletries,291.71,Personal Care
+2026-03-22,Fresh vegetables and fruits market,522.87,Food & Dining
+2026-03-22,Petrol pump payment,1001.9,Transport
+2026-03-22,Water utility bill,206.83,Bills & Utilities
+2026-03-23,Books and stationery,563.75,Education
+2026-03-23,Movie tickets,566.21,Entertainment
+2026-03-24,Auto rickshaw fare,177.39,Transport
+2026-03-24,Doctor consultation,916.08,Healthcare
+2026-03-24,Exam preparation material,749.24,Education
+2026-03-24,Online learning course subscription,2047.96,Education
+2026-03-24,Skincare and toiletries,220.16,Personal Care
+2026-03-25,Department store purchase,1911.15,Shopping
+2026-03-25,Electronics accessories,765.28,Shopping
+2026-03-25,Fitness class payment,1545.86,Personal Care
+2026-03-25,Technical reference book,839.81,Education
+2026-03-26,Exam preparation material,1072.18,Education
+2026-03-26,Grocery store - weekly household shopping,721.29,Food & Dining
+2026-03-26,Lunch near office,213.19,Food & Dining
+2026-03-26,Skincare and toiletries,892.42,Personal Care
+2026-03-27,Cafe coffee and snacks,466.29,Food & Dining
+2026-03-27,Cafe coffee and snacks,331.1,Food & Dining
+2026-03-27,Department store purchase,990.46,Shopping
+2026-03-27,Diagnostic laboratory test,1197.61,Healthcare
+2026-03-27,Fresh vegetables and fruits market,819.41,Food & Dining
+2026-03-27,Lunch near office,272.98,Food & Dining
+2026-03-27,Lunch near office,230.98,Food & Dining
+2026-03-28,Bakery and dairy purchase,465.27,Food & Dining
+2026-03-28,Household items - online marketplace,2069.06,Shopping
+2026-03-28,Lunch near office,229.97,Food & Dining
+2026-03-28,Restaurant dinner,556.61,Food & Dining
+2026-03-28,Salon and grooming,899.59,Personal Care
+2026-03-28,Skincare and toiletries,890.86,Personal Care
+2026-03-28,Technical reference book,356.88,Education
+2026-04-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-04-01,Technical reference book,739.34,Education
+2026-04-02,Auto rickshaw fare,137.73,Transport
+2026-04-02,Auto rickshaw fare,178.99,Transport
+2026-04-02,Gaming subscription,548.2,Entertainment
+2026-04-02,Lunch near office,296.89,Food & Dining
+2026-04-02,Restaurant dinner,1423.6,Food & Dining
+2026-04-03,Bakery and dairy purchase,199.03,Food & Dining
+2026-04-03,Bus pass recharge,571.92,Transport
+2026-04-03,Dental care appointment,531.86,Healthcare
+2026-04-03,Fitness class payment,1223.08,Personal Care
+2026-04-03,House rent payment,15500.0,Housing
+2026-04-03,Skincare and toiletries,1083.79,Personal Care
+2026-04-04,Event or concert ticket,631.82,Entertainment
+2026-04-04,Food delivery order,431.3,Food & Dining
+2026-04-04,Fresh vegetables and fruits market,457.1,Food & Dining
+2026-04-04,Home maintenance supplies,529.65,Bills & Utilities
+2026-04-04,Metro card recharge,359.34,Transport
+2026-04-04,Supermarket household groceries,1126.07,Food & Dining
+2026-04-04,Technical reference book,821.36,Education
+2026-04-05,Books and stationery,361.93,Education
+2026-04-05,Bus pass recharge,339.21,Transport
+2026-04-05,Fresh vegetables and fruits market,443.27,Food & Dining
+2026-04-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-04-05,Home maintenance supplies,862.14,Bills & Utilities
+2026-04-05,Supermarket household groceries,2420.08,Food & Dining
+2026-04-06,Doctor consultation,599.84,Healthcare
+2026-04-06,Event or concert ticket,1202.05,Entertainment
+2026-04-06,Lunch near office,190.73,Food & Dining
+2026-04-06,Metro card recharge,381.3,Transport
+2026-04-06,Personal accessories purchase,576.72,Shopping
+2026-04-06,Vehicle parking fee,80.24,Transport
+2026-04-07,Fitness class payment,1292.92,Personal Care
+2026-04-07,Fresh vegetables and fruits market,568.36,Food & Dining
+2026-04-07,Mobile postpaid bill - Jio,499.0,Bills & Utilities
+2026-04-08,Department store purchase,1967.6,Shopping
+2026-04-08,Movie tickets,867.85,Entertainment
+2026-04-08,Online clothing purchase,1965.62,Shopping
+2026-04-10,Electricity bill payment,2216.0,Bills & Utilities
+2026-04-10,Fitness class payment,556.59,Personal Care
+2026-04-10,Metro card recharge,397.88,Transport
+2026-04-10,Restaurant dinner,1687.61,Food & Dining
+2026-04-10,Restaurant dinner,659.18,Food & Dining
+2026-04-10,Supermarket household groceries,1701.17,Food & Dining
+2026-04-11,Fitness class payment,1460.61,Personal Care
+2026-04-11,Petrol pump payment,1448.5,Transport
+2026-04-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-04-12,Technical reference book,852.71,Education
+2026-04-13,Bakery and dairy purchase,485.53,Food & Dining
+2026-04-13,Dental care appointment,992.18,Healthcare
+2026-04-13,Fitness class payment,972.21,Personal Care
+2026-04-13,Lunch near office,135.14,Food & Dining
+2026-04-13,Online clothing purchase,1566.83,Shopping
+2026-04-14,Bus pass recharge,579.4,Transport
+2026-04-14,Event or concert ticket,2360.94,Entertainment
+2026-04-14,Exam preparation material,766.01,Education
+2026-04-14,Household items - online marketplace,1235.82,Shopping
+2026-04-14,Music subscription - Spotify,119.0,Entertainment
+2026-04-14,Pharmacy medicine purchase,623.9,Healthcare
+2026-04-14,Supermarket household groceries,2309.87,Food & Dining
+2026-04-15,Bus pass recharge,501.85,Transport
+2026-04-15,Department store purchase,563.16,Shopping
+2026-04-15,Exam preparation material,855.54,Education
+2026-04-15,Supermarket household groceries,829.74,Food & Dining
+2026-04-16,Footwear store purchase,1443.05,Shopping
+2026-04-16,Water utility bill,435.87,Bills & Utilities
+2026-04-17,Cooking gas cylinder,1053.75,Bills & Utilities
+2026-04-17,Electronics accessories,410.58,Shopping
+2026-04-17,Grocery store - weekly household shopping,792.22,Food & Dining
+2026-04-18,Monthly health insurance premium,1850.0,Healthcare
+2026-04-18,Salon and grooming,580.0,Personal Care
+2026-04-19,Bus pass recharge,363.53,Transport
+2026-04-19,Cab ride - app-based taxi,414.88,Transport
+2026-04-19,Cab ride - app-based taxi,314.96,Transport
+2026-04-19,Department store purchase,2248.31,Shopping
+2026-04-19,Food delivery order,675.75,Food & Dining
+2026-04-19,Metro card recharge,321.66,Transport
+2026-04-20,Bakery and dairy purchase,172.19,Food & Dining
+2026-04-20,Electronics accessories,840.4,Shopping
+2026-04-20,Petrol pump payment,1181.29,Transport
+2026-04-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-04-21,Fresh vegetables and fruits market,761.68,Food & Dining
+2026-04-21,Personal accessories purchase,813.57,Shopping
+2026-04-21,Technical reference book,1084.61,Education
+2026-04-22,Technical reference book,1041.21,Education
+2026-04-23,Cab ride - app-based taxi,140.75,Transport
+2026-04-23,Online learning course subscription,805.89,Education
+2026-04-24,Household items - online marketplace,804.09,Shopping
+2026-04-24,Lunch near office,119.31,Food & Dining
+2026-04-25,Food delivery order,910.09,Food & Dining
+2026-04-25,Household items - online marketplace,1721.17,Shopping
+2026-04-25,Movie tickets,697.16,Entertainment
+2026-04-25,Online clothing purchase,1135.62,Shopping
+2026-04-25,Pharmacy medicine purchase,258.17,Healthcare
+2026-04-25,Pharmacy medicine purchase,342.35,Healthcare
+2026-04-25,Restaurant dinner,1263.24,Food & Dining
+2026-04-25,Vehicle parking fee,74.11,Transport
+2026-04-25,Water utility bill,387.75,Bills & Utilities
+2026-04-26,Electronics accessories,1746.67,Shopping
+2026-04-26,Metro card recharge,425.26,Transport
+2026-04-26,Pharmacy medicine purchase,470.79,Healthcare
+2026-04-26,Vehicle parking fee,96.52,Transport
+2026-04-27,Cab ride - app-based taxi,339.32,Transport
+2026-04-27,Exam preparation material,307.06,Education
+2026-04-27,Footwear store purchase,1800.52,Shopping
+2026-04-27,Personal accessories purchase,1129.08,Shopping
+2026-04-27,Skincare and toiletries,503.01,Personal Care
+2026-04-28,Cafe coffee and snacks,410.6,Food & Dining
+2026-04-28,Cooking gas cylinder,1081.81,Bills & Utilities
+2026-04-28,Food delivery order,276.01,Food & Dining
+2026-04-28,Technical reference book,411.26,Education
+2026-05-01,Bus pass recharge,487.79,Transport
+2026-05-01,Exam preparation material,492.89,Education
+2026-05-01,Metro card recharge,652.93,Transport
+2026-05-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-05-03,Food delivery order,454.48,Food & Dining
+2026-05-03,Grocery store - weekly household shopping,1203.5,Food & Dining
+2026-05-03,Home maintenance supplies,547.43,Bills & Utilities
+2026-05-03,House rent payment,15500.0,Housing
+2026-05-03,Supermarket household groceries,766.12,Food & Dining
+2026-05-03,Vehicle parking fee,62.01,Transport
+2026-05-03,Vehicle parking fee,45.57,Transport
+2026-05-04,Bus pass recharge,479.99,Transport
+2026-05-04,Movie tickets,377.2,Entertainment
+2026-05-04,Supermarket household groceries,1171.05,Food & Dining
+2026-05-05,Cab ride - app-based taxi,300.3,Transport
+2026-05-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-05-05,Restaurant dinner,1486.51,Food & Dining
+2026-05-05,Supermarket household groceries,1080.34,Food & Dining
+2026-05-05,Supermarket household groceries,1686.73,Food & Dining
+2026-05-06,Online clothing purchase,2107.2,Shopping
+2026-05-07,Mobile postpaid bill - Jio,399.0,Bills & Utilities
+2026-05-07,Supermarket household groceries,770.27,Food & Dining
+2026-05-08,Auto rickshaw fare,173.42,Transport
+2026-05-08,Cafe coffee and snacks,405.14,Food & Dining
+2026-05-09,Food delivery order,837.53,Food & Dining
+2026-05-09,Skincare and toiletries,303.22,Personal Care
+2026-05-09,Supermarket household groceries,2152.37,Food & Dining
+2026-05-10,Cafe coffee and snacks,250.51,Food & Dining
+2026-05-10,Electricity bill payment,2309.0,Bills & Utilities
+2026-05-10,Fitness class payment,818.64,Personal Care
+2026-05-10,Food delivery order,311.37,Food & Dining
+2026-05-10,Footwear store purchase,2237.09,Shopping
+2026-05-10,Household items - online marketplace,466.81,Shopping
+2026-05-10,Petrol pump payment,1421.36,Transport
+2026-05-10,Water utility bill,314.67,Bills & Utilities
+2026-05-11,Cafe coffee and snacks,438.88,Food & Dining
+2026-05-12,Auto rickshaw fare,155.99,Transport
+2026-05-12,Bus pass recharge,554.51,Transport
+2026-05-12,Cab ride - app-based taxi,234.03,Transport
+2026-05-12,Doctor consultation,813.86,Healthcare
+2026-05-12,Event or concert ticket,766.82,Entertainment
+2026-05-12,Petrol pump payment,670.0,Transport
+2026-05-12,Restaurant dinner,1366.73,Food & Dining
+2026-05-12,Salon and grooming,663.19,Personal Care
+2026-05-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-05-12,Supermarket household groceries,1992.21,Food & Dining
+2026-05-13,Cooking gas cylinder,1067.8,Bills & Utilities
+2026-05-13,Dental care appointment,1122.09,Healthcare
+2026-05-13,Doctor consultation,761.48,Healthcare
+2026-05-13,Petrol pump payment,1466.3,Transport
+2026-05-13,Vehicle parking fee,96.5,Transport
+2026-05-14,Fresh vegetables and fruits market,278.65,Food & Dining
+2026-05-14,Grocery store - weekly household shopping,895.02,Food & Dining
+2026-05-14,Lunch near office,272.83,Food & Dining
+2026-05-14,Music subscription - Spotify,119.0,Entertainment
+2026-05-15,Bus pass recharge,392.13,Transport
+2026-05-15,Online clothing purchase,1593.52,Shopping
+2026-05-16,Cab ride - app-based taxi,522.19,Transport
+2026-05-16,Cooking gas cylinder,1083.92,Bills & Utilities
+2026-05-16,Doctor consultation,857.87,Healthcare
+2026-05-16,Personal accessories purchase,838.99,Shopping
+2026-05-16,Restaurant dinner,1119.87,Food & Dining
+2026-05-16,Weekend trip expenses,3066.02,Travel
+2026-05-17,Bus pass recharge,483.88,Transport
+2026-05-17,Metro card recharge,486.96,Transport
+2026-05-17,Metro card recharge,615.7,Transport
+2026-05-17,Metro card recharge,672.62,Transport
+2026-05-17,Restaurant dinner,1521.49,Food & Dining
+2026-05-18,Cooking gas cylinder,1138.35,Bills & Utilities
+2026-05-18,Monthly health insurance premium,1850.0,Healthcare
+2026-05-19,Bakery and dairy purchase,252.1,Food & Dining
+2026-05-19,Footwear store purchase,2242.8,Shopping
+2026-05-19,Movie tickets,516.54,Entertainment
+2026-05-19,Personal accessories purchase,537.62,Shopping
+2026-05-19,Restaurant dinner,1548.2,Food & Dining
+2026-05-19,Vehicle parking fee,72.34,Transport
+2026-05-20,Fitness class payment,1192.19,Personal Care
+2026-05-20,Food delivery order,443.74,Food & Dining
+2026-05-20,Personal accessories purchase,339.78,Shopping
+2026-05-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-05-20,Supermarket household groceries,1107.68,Food & Dining
+2026-05-21,Fitness class payment,1089.66,Personal Care
+2026-05-21,Footwear store purchase,2744.76,Shopping
+2026-05-21,Grocery store - weekly household shopping,775.9,Food & Dining
+2026-05-22,Metro card recharge,384.18,Transport
+2026-05-22,Personal accessories purchase,354.19,Shopping
+2026-05-22,Unexpected medical procedure,14600.0,Healthcare
+2026-05-23,Metro card recharge,219.46,Transport
+2026-05-23,Restaurant dinner,668.66,Food & Dining
+2026-05-23,Skincare and toiletries,338.84,Personal Care
+2026-05-24,Lunch near office,299.92,Food & Dining
+2026-05-24,Lunch near office,298.12,Food & Dining
+2026-05-24,Restaurant dinner,1190.89,Food & Dining
+2026-05-25,Bus pass recharge,524.02,Transport
+2026-05-25,Department store purchase,750.18,Shopping
+2026-05-25,Event or concert ticket,1802.26,Entertainment
+2026-05-25,Personal accessories purchase,317.76,Shopping
+2026-05-26,Event or concert ticket,1046.43,Entertainment
+2026-05-26,Exam preparation material,786.98,Education
+2026-05-26,Household items - online marketplace,785.38,Shopping
+2026-05-26,Lunch near office,216.74,Food & Dining
+2026-05-27,Exam preparation material,303.39,Education
+2026-05-27,Fitness class payment,870.01,Personal Care
+2026-05-27,Food delivery order,581.27,Food & Dining
+2026-05-27,Gaming subscription,214.32,Entertainment
+2026-05-27,Petrol pump payment,1499.91,Transport
+2026-05-27,Pharmacy medicine purchase,455.87,Healthcare
+2026-05-28,Bakery and dairy purchase,408.36,Food & Dining
+2026-05-28,Cafe coffee and snacks,223.0,Food & Dining
+2026-05-28,Electronics accessories,1631.56,Shopping
+2026-05-28,Metro card recharge,605.26,Transport
+2026-06-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-06-01,Skincare and toiletries,1060.46,Personal Care
+2026-06-02,Cab ride - app-based taxi,614.98,Transport
+2026-06-02,Pharmacy medicine purchase,310.89,Healthcare
+2026-06-02,Salon and grooming,664.66,Personal Care
+2026-06-03,Grocery store - weekly household shopping,2057.3,Food & Dining
+2026-06-03,House rent payment,15500.0,Housing
+2026-06-03,Lunch near office,168.91,Food & Dining
+2026-06-03,Metro card recharge,320.33,Transport
+2026-06-03,Online clothing purchase,3316.83,Shopping
+2026-06-03,Supermarket household groceries,2309.55,Food & Dining
+2026-06-04,Bakery and dairy purchase,401.29,Food & Dining
+2026-06-04,Cafe coffee and snacks,466.35,Food & Dining
+2026-06-04,Department store purchase,946.92,Shopping
+2026-06-04,Pharmacy medicine purchase,835.45,Healthcare
+2026-06-05,Cab ride - app-based taxi,236.14,Transport
+2026-06-05,Cafe coffee and snacks,326.17,Food & Dining
+2026-06-05,Fitness class payment,568.51,Personal Care
+2026-06-05,Freelance website project payment,6760.0,Income
+2026-06-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-06-05,Household items - online marketplace,1984.06,Shopping
+2026-06-05,Personal accessories purchase,896.17,Shopping
+2026-06-05,Petrol pump payment,1224.47,Transport
+2026-06-05,Technical reference book,551.37,Education
+2026-06-06,Fresh vegetables and fruits market,529.24,Food & Dining
+2026-06-06,Lunch near office,233.85,Food & Dining
+2026-06-06,Petrol pump payment,907.88,Transport
+2026-06-06,Salon and grooming,843.6,Personal Care
+2026-06-06,Water utility bill,392.75,Bills & Utilities
+2026-06-07,Household items - online marketplace,825.62,Shopping
+2026-06-07,Mobile postpaid bill - Jio,399.0,Bills & Utilities
+2026-06-07,Online learning course subscription,1985.03,Education
+2026-06-07,Restaurant dinner,1007.5,Food & Dining
+2026-06-07,Supermarket household groceries,920.86,Food & Dining
+2026-06-07,Technical reference book,868.57,Education
+2026-06-08,Footwear store purchase,1593.26,Shopping
+2026-06-08,Grocery store - weekly household shopping,1521.91,Food & Dining
+2026-06-08,Lunch near office,213.96,Food & Dining
+2026-06-08,Water utility bill,330.68,Bills & Utilities
+2026-06-08,Water utility bill,267.37,Bills & Utilities
+2026-06-09,Supermarket household groceries,1357.7,Food & Dining
+2026-06-10,Cab ride - app-based taxi,520.63,Transport
+2026-06-10,Electricity bill payment,1291.0,Bills & Utilities
+2026-06-10,Gaming subscription,315.18,Entertainment
+2026-06-10,Home maintenance supplies,421.04,Bills & Utilities
+2026-06-10,Movie tickets,683.23,Entertainment
+2026-06-10,Salon and grooming,341.09,Personal Care
+2026-06-11,Bus pass recharge,580.21,Transport
+2026-06-11,Restaurant dinner,469.01,Food & Dining
+2026-06-12,Auto rickshaw fare,223.72,Transport
+2026-06-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-06-12,Supermarket household groceries,1302.38,Food & Dining
+2026-06-12,Vehicle parking fee,71.08,Transport
+2026-06-13,Cab ride - app-based taxi,646.21,Transport
+2026-06-13,Exam preparation material,568.29,Education
+2026-06-13,Footwear store purchase,903.07,Shopping
+2026-06-13,Personal accessories purchase,579.69,Shopping
+2026-06-13,Technical reference book,964.79,Education
+2026-06-14,Music subscription - Spotify,119.0,Entertainment
+2026-06-14,Restaurant dinner,1295.09,Food & Dining
+2026-06-14,Technical reference book,941.86,Education
+2026-06-14,Water utility bill,188.57,Bills & Utilities
+2026-06-15,Cooking gas cylinder,986.59,Bills & Utilities
+2026-06-15,Fresh vegetables and fruits market,364.47,Food & Dining
+2026-06-15,Grocery store - weekly household shopping,2166.66,Food & Dining
+2026-06-15,Vehicle parking fee,36.93,Transport
+2026-06-16,Bus pass recharge,442.23,Transport
+2026-06-16,Cooking gas cylinder,1001.73,Bills & Utilities
+2026-06-17,Dental care appointment,654.6,Healthcare
+2026-06-17,Exam preparation material,952.94,Education
+2026-06-17,Metro card recharge,426.72,Transport
+2026-06-17,Pharmacy medicine purchase,529.9,Healthcare
+2026-06-17,Technical reference book,572.33,Education
+2026-06-18,Books and stationery,183.99,Education
+2026-06-18,Electronics accessories,840.03,Shopping
+2026-06-18,Lunch near office,136.78,Food & Dining
+2026-06-18,Monthly health insurance premium,1850.0,Healthcare
+2026-06-18,Supermarket household groceries,2438.01,Food & Dining
+2026-06-19,Grocery store - weekly household shopping,1806.0,Food & Dining
+2026-06-19,Hotel booking,7137.75,Travel
+2026-06-19,Pharmacy medicine purchase,323.4,Healthcare
+2026-06-20,Petrol pump payment,1472.06,Transport
+2026-06-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-06-21,Auto rickshaw fare,88.63,Transport
+2026-06-21,Electronics accessories,691.07,Shopping
+2026-06-21,Online clothing purchase,3422.41,Shopping
+2026-06-21,Restaurant dinner,1437.01,Food & Dining
+2026-06-21,Supermarket household groceries,2536.37,Food & Dining
+2026-06-22,Cafe coffee and snacks,207.28,Food & Dining
+2026-06-22,Doctor consultation,857.12,Healthcare
+2026-06-22,Fresh vegetables and fruits market,269.33,Food & Dining
+2026-06-22,Grocery store - weekly household shopping,1341.98,Food & Dining
+2026-06-22,Lunch near office,129.56,Food & Dining
+2026-06-22,Personal accessories purchase,525.05,Shopping
+2026-06-22,Petrol pump payment,988.34,Transport
+2026-06-23,Cab ride - app-based taxi,279.39,Transport
+2026-06-23,Dental care appointment,2054.55,Healthcare
+2026-06-23,Electronics accessories,1263.21,Shopping
+2026-06-23,Vehicle parking fee,140.77,Transport
+2026-06-23,Water utility bill,388.22,Bills & Utilities
+2026-06-24,Bakery and dairy purchase,226.82,Food & Dining
+2026-06-24,Books and stationery,592.07,Education
+2026-06-24,Restaurant dinner,1483.87,Food & Dining
+2026-06-24,Skincare and toiletries,270.72,Personal Care
+2026-06-25,Bakery and dairy purchase,342.54,Food & Dining
+2026-06-25,Cab ride - app-based taxi,406.07,Transport
+2026-06-25,Lunch near office,147.1,Food & Dining
+2026-06-26,Dental care appointment,786.0,Healthcare
+2026-06-26,Skincare and toiletries,431.01,Personal Care
+2026-06-27,Department store purchase,2357.45,Shopping
+2026-06-27,Exam preparation material,431.89,Education
+2026-06-27,Exam preparation material,702.14,Education
+2026-06-28,Gaming subscription,269.2,Entertainment
+2026-06-28,Gaming subscription,390.76,Entertainment
+2026-06-28,Home maintenance supplies,332.99,Bills & Utilities
+2026-06-28,Vehicle parking fee,140.46,Transport
+2026-07-01,Electronics accessories,1588.76,Shopping
+2026-07-01,Fitness class payment,553.37,Personal Care
+2026-07-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-07-01,Petrol pump payment,572.95,Transport
+2026-07-01,Supermarket household groceries,1952.64,Food & Dining
+2026-07-03,Auto rickshaw fare,207.94,Transport
+2026-07-03,Bus pass recharge,408.36,Transport
+2026-07-03,Cafe coffee and snacks,376.72,Food & Dining
+2026-07-03,Dental care appointment,1330.79,Healthcare
+2026-07-03,Food delivery order,573.49,Food & Dining
+2026-07-03,House rent payment,15500.0,Housing
+2026-07-03,Lunch near office,146.43,Food & Dining
+2026-07-03,Supermarket household groceries,1215.08,Food & Dining
+2026-07-04,Bakery and dairy purchase,182.77,Food & Dining
+2026-07-04,Household items - online marketplace,1321.97,Shopping
+2026-07-04,Lunch near office,163.34,Food & Dining
+2026-07-04,Supermarket household groceries,1361.77,Food & Dining
+2026-07-04,Vehicle parking fee,91.49,Transport
+2026-07-04,Water utility bill,208.61,Bills & Utilities
+2026-07-05,Books and stationery,374.56,Education
+2026-07-05,Footwear store purchase,1715.72,Shopping
+2026-07-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-07-05,Restaurant dinner,953.96,Food & Dining
+2026-07-05,Weekend activity,889.33,Entertainment
+2026-07-06,Cooking gas cylinder,1019.75,Bills & Utilities
+2026-07-06,Exam preparation material,935.24,Education
+2026-07-06,Salon and grooming,621.77,Personal Care
+2026-07-07,Bus pass recharge,464.94,Transport
+2026-07-07,Mobile postpaid bill - Jio,399.0,Bills & Utilities
+2026-07-07,Supermarket household groceries,2491.65,Food & Dining
+2026-07-08,Cab ride - app-based taxi,644.82,Transport
+2026-07-08,Fresh vegetables and fruits market,564.63,Food & Dining
+2026-07-08,Home maintenance supplies,1119.15,Bills & Utilities
+2026-07-08,Pharmacy medicine purchase,205.31,Healthcare
+2026-07-08,Restaurant dinner,872.8,Food & Dining
+2026-07-09,Books and stationery,430.93,Education
+2026-07-09,Food delivery order,815.11,Food & Dining
+2026-07-09,Footwear store purchase,1384.18,Shopping
+2026-07-09,Water utility bill,188.0,Bills & Utilities
+2026-07-10,Books and stationery,286.91,Education
+2026-07-10,Electricity bill payment,1576.0,Bills & Utilities
+2026-07-10,Grocery store - weekly household shopping,1398.3,Food & Dining
+2026-07-10,Weekend activity,1132.43,Entertainment
+2026-07-11,Books and stationery,895.15,Education
+2026-07-11,Fresh vegetables and fruits market,263.55,Food & Dining
+2026-07-11,Lunch near office,293.36,Food & Dining
+2026-07-11,Restaurant dinner,1195.08,Food & Dining
+2026-07-12,Cafe coffee and snacks,302.06,Food & Dining
+2026-07-12,Online learning course subscription,1844.02,Education
+2026-07-12,Pharmacy medicine purchase,510.62,Healthcare
+2026-07-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-07-12,Weekend activity,716.07,Entertainment
+2026-07-13,Cafe coffee and snacks,280.48,Food & Dining
+2026-07-13,Household items - online marketplace,702.12,Shopping
+2026-07-13,Movie tickets,523.83,Entertainment
+2026-07-13,Online learning course subscription,658.04,Education
+2026-07-13,Vehicle parking fee,144.58,Transport
+2026-07-14,Auto rickshaw fare,133.64,Transport
+2026-07-14,Exam preparation material,831.99,Education
+2026-07-14,Footwear store purchase,2080.96,Shopping
+2026-07-14,Music subscription - Spotify,119.0,Entertainment
+2026-07-14,Pharmacy medicine purchase,509.89,Healthcare
+2026-07-14,Restaurant dinner,567.85,Food & Dining
+2026-07-14,Restaurant dinner,535.41,Food & Dining
+2026-07-15,Food delivery order,342.79,Food & Dining
+2026-07-15,Restaurant dinner,874.68,Food & Dining
+2026-07-16,Books and stationery,607.28,Education
+2026-07-16,Cab ride - app-based taxi,502.08,Transport
+2026-07-16,Electronics accessories,1725.36,Shopping
+2026-07-17,Bus pass recharge,456.01,Transport
+2026-07-17,Lunch near office,102.37,Food & Dining
+2026-07-17,Lunch near office,292.77,Food & Dining
+2026-07-18,Cab ride - app-based taxi,377.94,Transport
+2026-07-18,Monthly health insurance premium,1850.0,Healthcare
+2026-07-18,Movie tickets,779.7,Entertainment
+2026-07-18,Restaurant dinner,1370.31,Food & Dining
+2026-07-18,Supermarket household groceries,1049.69,Food & Dining
+2026-07-19,Food delivery order,890.64,Food & Dining
+2026-07-19,Household items - online marketplace,1413.03,Shopping
+2026-07-19,Lunch near office,222.26,Food & Dining
+2026-07-19,Technical reference book,1114.41,Education
+2026-07-19,Weekend activity,596.76,Entertainment
+2026-07-20,Bakery and dairy purchase,332.77,Food & Dining
+2026-07-20,Bakery and dairy purchase,455.12,Food & Dining
+2026-07-20,Dental care appointment,625.74,Healthcare
+2026-07-20,Gaming subscription,319.17,Entertainment
+2026-07-20,Household items - online marketplace,417.1,Shopping
+2026-07-20,Lunch near office,166.44,Food & Dining
+2026-07-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-07-20,Technical reference book,491.39,Education
+2026-07-21,Lunch near office,242.34,Food & Dining
+2026-07-21,Supermarket household groceries,1702.66,Food & Dining
+2026-07-22,Household items - online marketplace,1092.1,Shopping
+2026-07-23,Bus pass recharge,331.0,Transport
+2026-07-23,Petrol pump payment,1005.49,Transport
+2026-07-23,Water utility bill,258.69,Bills & Utilities
+2026-07-24,Books and stationery,896.04,Education
+2026-07-24,Lunch near office,255.83,Food & Dining
+2026-07-24,Metro card recharge,258.03,Transport
+2026-07-25,Cafe coffee and snacks,331.33,Food & Dining
+2026-07-25,Food delivery order,544.66,Food & Dining
+2026-07-25,Vehicle parking fee,69.81,Transport
+2026-07-26,Food delivery order,470.44,Food & Dining
+2026-07-26,Food delivery order,769.2,Food & Dining
+2026-07-27,Cooking gas cylinder,1030.99,Bills & Utilities
+2026-07-27,Diagnostic laboratory test,374.86,Healthcare
+2026-07-27,Electronics accessories,1451.43,Shopping
+2026-07-28,Cafe coffee and snacks,324.01,Food & Dining
+2026-07-28,Fresh vegetables and fruits market,642.24,Food & Dining
+2026-07-28,Petrol pump payment,1194.68,Transport
+2026-07-28,Technical reference book,830.98,Education
+2026-08-01,Fresh vegetables and fruits market,566.97,Food & Dining
+2026-08-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-08-02,Books and stationery,409.24,Education
+2026-08-02,Cafe coffee and snacks,271.13,Food & Dining
+2026-08-02,Movie tickets,655.14,Entertainment
+2026-08-03,Auto rickshaw fare,213.82,Transport
+2026-08-03,Books and stationery,510.51,Education
+2026-08-03,Cooking gas cylinder,1077.91,Bills & Utilities
+2026-08-03,Doctor consultation,434.74,Healthcare
+2026-08-03,House rent payment,15500.0,Housing
+2026-08-03,Personal accessories purchase,352.68,Shopping
+2026-08-03,Pharmacy medicine purchase,286.47,Healthcare
+2026-08-03,Supermarket household groceries,1216.72,Food & Dining
+2026-08-04,Bus pass recharge,532.08,Transport
+2026-08-04,Bus pass recharge,504.53,Transport
+2026-08-04,Cafe coffee and snacks,298.16,Food & Dining
+2026-08-04,Food delivery order,755.04,Food & Dining
+2026-08-05,Cafe coffee and snacks,470.75,Food & Dining
+2026-08-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-08-05,Salon and grooming,832.79,Personal Care
+2026-08-06,Auto rickshaw fare,163.4,Transport
+2026-08-06,Grocery store - weekly household shopping,1595.99,Food & Dining
+2026-08-07,Fresh vegetables and fruits market,258.28,Food & Dining
+2026-08-07,Mobile postpaid bill - Jio,499.0,Bills & Utilities
+2026-08-08,Cab ride - app-based taxi,373.18,Transport
+2026-08-08,Lunch near office,144.9,Food & Dining
+2026-08-08,Metro card recharge,587.82,Transport
+2026-08-09,Cab ride - app-based taxi,426.04,Transport
+2026-08-09,Cab ride - app-based taxi,245.49,Transport
+2026-08-09,Food delivery order,431.21,Food & Dining
+2026-08-09,Restaurant dinner,946.38,Food & Dining
+2026-08-10,Electricity bill payment,2332.0,Bills & Utilities
+2026-08-10,Restaurant dinner,1640.9,Food & Dining
+2026-08-10,Restaurant dinner,1540.26,Food & Dining
+2026-08-12,Department store purchase,918.49,Shopping
+2026-08-12,Food delivery order,288.14,Food & Dining
+2026-08-12,Grocery store - weekly household shopping,903.94,Food & Dining
+2026-08-12,Household items - online marketplace,1137.64,Shopping
+2026-08-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-08-13,Grocery store - weekly household shopping,2120.45,Food & Dining
+2026-08-13,Metro card recharge,597.84,Transport
+2026-08-14,Dental care appointment,1097.61,Healthcare
+2026-08-14,Gaming subscription,259.23,Entertainment
+2026-08-14,Movie tickets,486.1,Entertainment
+2026-08-14,Movie tickets,501.01,Entertainment
+2026-08-14,Music subscription - Spotify,119.0,Entertainment
+2026-08-14,Supermarket household groceries,701.28,Food & Dining
+2026-08-15,Cafe coffee and snacks,307.0,Food & Dining
+2026-08-15,Fresh vegetables and fruits market,348.62,Food & Dining
+2026-08-15,Lunch near office,223.22,Food & Dining
+2026-08-15,Online clothing purchase,2828.01,Shopping
+2026-08-15,Water utility bill,198.61,Bills & Utilities
+2026-08-16,Bakery and dairy purchase,290.97,Food & Dining
+2026-08-16,Grocery store - weekly household shopping,1029.05,Food & Dining
+2026-08-16,Laptop replacement purchase,58900.0,Shopping
+2026-08-16,Lunch near office,264.97,Food & Dining
+2026-08-17,Cafe coffee and snacks,443.02,Food & Dining
+2026-08-17,Movie tickets,437.04,Entertainment
+2026-08-17,Salon and grooming,395.07,Personal Care
+2026-08-18,Cooking gas cylinder,1083.12,Bills & Utilities
+2026-08-18,Monthly health insurance premium,1850.0,Healthcare
+2026-08-18,Skincare and toiletries,481.12,Personal Care
+2026-08-19,Auto rickshaw fare,88.13,Transport
+2026-08-19,Cafe coffee and snacks,409.96,Food & Dining
+2026-08-19,Cooking gas cylinder,1094.98,Bills & Utilities
+2026-08-19,Food delivery order,466.56,Food & Dining
+2026-08-19,Fresh vegetables and fruits market,407.77,Food & Dining
+2026-08-19,Gaming subscription,384.57,Entertainment
+2026-08-20,Bakery and dairy purchase,461.64,Food & Dining
+2026-08-20,Food delivery order,369.98,Food & Dining
+2026-08-20,Intercity train ticket,1243.4,Travel
+2026-08-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-08-21,Bakery and dairy purchase,379.09,Food & Dining
+2026-08-21,Bus pass recharge,387.11,Transport
+2026-08-21,Bus pass recharge,390.8,Transport
+2026-08-21,Fresh vegetables and fruits market,553.26,Food & Dining
+2026-08-21,Household items - online marketplace,1131.38,Shopping
+2026-08-21,Restaurant dinner,784.51,Food & Dining
+2026-08-22,Bakery and dairy purchase,150.15,Food & Dining
+2026-08-22,Cafe coffee and snacks,394.13,Food & Dining
+2026-08-22,Gaming subscription,455.63,Entertainment
+2026-08-22,Home maintenance supplies,1185.49,Bills & Utilities
+2026-08-22,Skincare and toiletries,181.35,Personal Care
+2026-08-22,Supermarket household groceries,2197.78,Food & Dining
+2026-08-22,Weekend activity,597.14,Entertainment
+2026-08-23,Bakery and dairy purchase,367.1,Food & Dining
+2026-08-23,Books and stationery,372.25,Education
+2026-08-23,Dental care appointment,1579.23,Healthcare
+2026-08-23,Food delivery order,788.65,Food & Dining
+2026-08-23,Restaurant dinner,611.25,Food & Dining
+2026-08-24,Auto rickshaw fare,137.11,Transport
+2026-08-24,Bus pass recharge,324.57,Transport
+2026-08-24,Lunch near office,225.12,Food & Dining
+2026-08-24,Movie tickets,541.71,Entertainment
+2026-08-24,Skincare and toiletries,824.67,Personal Care
+2026-08-25,Bus pass recharge,499.42,Transport
+2026-08-25,Food delivery order,320.1,Food & Dining
+2026-08-25,Fresh vegetables and fruits market,571.55,Food & Dining
+2026-08-25,Household items - online marketplace,1393.55,Shopping
+2026-08-25,Supermarket household groceries,2513.46,Food & Dining
+2026-08-26,Books and stationery,654.44,Education
+2026-08-26,Gaming subscription,584.11,Entertainment
+2026-08-26,Movie tickets,359.74,Entertainment
+2026-08-27,Bus pass recharge,361.98,Transport
+2026-08-27,Household items - online marketplace,449.71,Shopping
+2026-08-28,Bakery and dairy purchase,443.19,Food & Dining
+2026-08-28,Cab ride - app-based taxi,214.85,Transport
+2026-08-28,Food delivery order,558.24,Food & Dining
+2026-08-28,Grocery store - weekly household shopping,1996.81,Food & Dining
+2026-08-28,Metro card recharge,696.24,Transport
+2026-08-28,Movie tickets,374.54,Entertainment
+2026-08-28,Water utility bill,215.64,Bills & Utilities
+2026-09-01,Bakery and dairy purchase,483.87,Food & Dining
+2026-09-01,Gaming subscription,220.8,Entertainment
+2026-09-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-09-02,Bakery and dairy purchase,266.42,Food & Dining
+2026-09-02,Freelance website project payment,11097.0,Income
+2026-09-02,Gaming subscription,247.58,Entertainment
+2026-09-03,Food delivery order,889.72,Food & Dining
+2026-09-03,Footwear store purchase,1752.52,Shopping
+2026-09-03,Gaming subscription,264.06,Entertainment
+2026-09-03,House rent payment,15500.0,Housing
+2026-09-04,Doctor consultation,456.84,Healthcare
+2026-09-04,Lunch near office,131.42,Food & Dining
+2026-09-04,Skincare and toiletries,682.34,Personal Care
+2026-09-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-09-05,Hotel booking,2079.91,Travel
+2026-09-05,Household items - online marketplace,469.41,Shopping
+2026-09-05,Metro card recharge,339.89,Transport
+2026-09-06,Bakery and dairy purchase,512.6,Food & Dining
+2026-09-06,Fresh vegetables and fruits market,294.52,Food & Dining
+2026-09-06,Personal accessories purchase,1199.61,Shopping
+2026-09-06,Petrol pump payment,1388.18,Transport
+2026-09-06,Restaurant dinner,910.02,Food & Dining
+2026-09-06,Skincare and toiletries,678.75,Personal Care
+2026-09-06,Supermarket household groceries,1028.47,Food & Dining
+2026-09-06,Technical reference book,1047.08,Education
+2026-09-07,Footwear store purchase,993.97,Shopping
+2026-09-07,Mobile postpaid bill - Jio,399.0,Bills & Utilities
+2026-09-08,Grocery store - weekly household shopping,1144.26,Food & Dining
+2026-09-08,Movie tickets,758.43,Entertainment
+2026-09-09,Technical reference book,729.64,Education
+2026-09-10,Diagnostic laboratory test,1307.87,Healthcare
+2026-09-10,Electricity bill payment,2430.0,Bills & Utilities
+2026-09-11,Cooking gas cylinder,945.52,Bills & Utilities
+2026-09-11,Dental care appointment,1496.23,Healthcare
+2026-09-11,Movie tickets,476.95,Entertainment
+2026-09-12,Electronics accessories,1738.87,Shopping
+2026-09-12,Event or concert ticket,2234.95,Entertainment
+2026-09-12,Fresh vegetables and fruits market,301.42,Food & Dining
+2026-09-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-09-13,Footwear store purchase,1542.04,Shopping
+2026-09-13,Lunch near office,264.34,Food & Dining
+2026-09-13,Vehicle parking fee,90.29,Transport
+2026-09-14,Cooking gas cylinder,931.55,Bills & Utilities
+2026-09-14,Music subscription - Spotify,119.0,Entertainment
+2026-09-15,Cab ride - app-based taxi,265.74,Transport
+2026-09-15,Event or concert ticket,745.06,Entertainment
+2026-09-15,Grocery store - weekly household shopping,724.63,Food & Dining
+2026-09-15,Petrol pump payment,558.0,Transport
+2026-09-16,Dental care appointment,1425.68,Healthcare
+2026-09-16,Doctor consultation,930.73,Healthcare
+2026-09-16,Food delivery order,262.77,Food & Dining
+2026-09-16,Food delivery order,933.25,Food & Dining
+2026-09-16,Personal accessories purchase,887.07,Shopping
+2026-09-16,Skincare and toiletries,902.09,Personal Care
+2026-09-17,Auto rickshaw fare,212.76,Transport
+2026-09-17,Bus pass recharge,559.63,Transport
+2026-09-18,Cafe coffee and snacks,267.34,Food & Dining
+2026-09-18,Food delivery order,584.19,Food & Dining
+2026-09-18,Grocery store - weekly household shopping,1259.0,Food & Dining
+2026-09-18,Intercity train ticket,602.3,Travel
+2026-09-18,Lunch near office,270.92,Food & Dining
+2026-09-18,Monthly health insurance premium,1850.0,Healthcare
+2026-09-18,Salon and grooming,725.79,Personal Care
+2026-09-19,Bakery and dairy purchase,193.76,Food & Dining
+2026-09-19,Bus pass recharge,262.15,Transport
+2026-09-19,Cab ride - app-based taxi,563.65,Transport
+2026-09-19,Cooking gas cylinder,944.03,Bills & Utilities
+2026-09-19,Diagnostic laboratory test,1723.96,Healthcare
+2026-09-19,Fresh vegetables and fruits market,804.96,Food & Dining
+2026-09-19,Weekend activity,1172.17,Entertainment
+2026-09-19,Weekend trip expenses,1318.51,Travel
+2026-09-20,Cooking gas cylinder,984.49,Bills & Utilities
+2026-09-20,Fitness class payment,1245.29,Personal Care
+2026-09-20,Metro card recharge,228.08,Transport
+2026-09-20,Metro card recharge,593.28,Transport
+2026-09-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-09-20,Salon and grooming,649.17,Personal Care
+2026-09-20,Supermarket household groceries,701.3,Food & Dining
+2026-09-21,Auto rickshaw fare,206.54,Transport
+2026-09-21,Bus pass recharge,470.6,Transport
+2026-09-21,Bus pass recharge,342.75,Transport
+2026-09-21,Fitness class payment,534.09,Personal Care
+2026-09-21,Fresh vegetables and fruits market,368.65,Food & Dining
+2026-09-21,Home maintenance supplies,1160.66,Bills & Utilities
+2026-09-22,Online learning course subscription,1896.65,Education
+2026-09-23,Bakery and dairy purchase,162.3,Food & Dining
+2026-09-23,Restaurant dinner,1433.92,Food & Dining
+2026-09-23,Weekend activity,541.48,Entertainment
+2026-09-24,Personal accessories purchase,457.89,Shopping
+2026-09-24,Restaurant dinner,1767.41,Food & Dining
+2026-09-24,Supermarket household groceries,967.22,Food & Dining
+2026-09-25,Water utility bill,409.7,Bills & Utilities
+2026-09-26,Cafe coffee and snacks,421.21,Food & Dining
+2026-09-26,Fresh vegetables and fruits market,460.29,Food & Dining
+2026-09-26,Grocery store - weekly household shopping,2183.58,Food & Dining
+2026-09-27,Cafe coffee and snacks,215.95,Food & Dining
+2026-09-27,Gaming subscription,251.29,Entertainment
+2026-09-27,Grocery store - weekly household shopping,1953.24,Food & Dining
+2026-09-27,Household items - online marketplace,941.87,Shopping
+2026-09-27,Lunch near office,140.38,Food & Dining
+2026-09-28,Cab ride - app-based taxi,168.75,Transport
+2026-09-28,Footwear store purchase,2348.73,Shopping
+2026-10-01,Cafe coffee and snacks,383.04,Food & Dining
+2026-10-01,Doctor consultation,526.71,Healthcare
+2026-10-01,Exam preparation material,746.81,Education
+2026-10-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-10-01,Vehicle parking fee,135.52,Transport
+2026-10-02,Food delivery order,412.81,Food & Dining
+2026-10-02,Petrol pump payment,883.96,Transport
+2026-10-02,Restaurant dinner,873.11,Food & Dining
+2026-10-03,House rent payment,15500.0,Housing
+2026-10-03,Lunch near office,221.0,Food & Dining
+2026-10-03,Lunch near office,188.14,Food & Dining
+2026-10-03,Water utility bill,417.19,Bills & Utilities
+2026-10-04,Bakery and dairy purchase,278.92,Food & Dining
+2026-10-04,Fitness class payment,1290.64,Personal Care
+2026-10-04,Technical reference book,603.7,Education
+2026-10-05,Grocery store - weekly household shopping,664.99,Food & Dining
+2026-10-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-10-05,Home maintenance supplies,498.79,Bills & Utilities
+2026-10-06,Grocery store - weekly household shopping,1249.18,Food & Dining
+2026-10-06,Vehicle parking fee,71.97,Transport
+2026-10-06,Vehicle parking fee,111.41,Transport
+2026-10-07,Annual performance bonus,18000.0,Income
+2026-10-07,Food delivery order,826.99,Food & Dining
+2026-10-07,Mobile postpaid bill - Jio,499.0,Bills & Utilities
+2026-10-07,Restaurant dinner,635.44,Food & Dining
+2026-10-07,Water utility bill,277.0,Bills & Utilities
+2026-10-08,Cafe coffee and snacks,421.31,Food & Dining
+2026-10-08,Footwear store purchase,3025.93,Shopping
+2026-10-08,Lunch near office,103.82,Food & Dining
+2026-10-08,Metro card recharge,540.59,Transport
+2026-10-08,Online learning course subscription,2153.22,Education
+2026-10-09,Online learning course subscription,1767.52,Education
+2026-10-10,Auto rickshaw fare,91.46,Transport
+2026-10-10,Electricity bill payment,1959.0,Bills & Utilities
+2026-10-10,Fresh vegetables and fruits market,744.31,Food & Dining
+2026-10-10,Grocery store - weekly household shopping,1665.87,Food & Dining
+2026-10-11,Department store purchase,1622.11,Shopping
+2026-10-11,Gaming subscription,577.77,Entertainment
+2026-10-11,Household items - online marketplace,3265.07,Shopping
+2026-10-11,Skincare and toiletries,905.04,Personal Care
+2026-10-11,Supermarket household groceries,2170.66,Food & Dining
+2026-10-12,Cafe coffee and snacks,201.46,Food & Dining
+2026-10-12,Household items - online marketplace,1962.84,Shopping
+2026-10-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-10-13,Auto rickshaw fare,84.75,Transport
+2026-10-13,Petrol pump payment,1754.93,Transport
+2026-10-13,Petrol pump payment,853.38,Transport
+2026-10-14,Cafe coffee and snacks,448.84,Food & Dining
+2026-10-14,Cafe coffee and snacks,216.87,Food & Dining
+2026-10-14,Lunch near office,205.97,Food & Dining
+2026-10-14,Movie tickets,713.85,Entertainment
+2026-10-14,Music subscription - Spotify,119.0,Entertainment
+2026-10-15,Books and stationery,433.07,Education
+2026-10-15,Vehicle parking fee,137.14,Transport
+2026-10-16,Books and stationery,406.21,Education
+2026-10-16,Doctor consultation,689.85,Healthcare
+2026-10-16,Metro card recharge,473.64,Transport
+2026-10-16,Restaurant dinner,1501.57,Food & Dining
+2026-10-16,Supermarket household groceries,1786.84,Food & Dining
+2026-10-17,Bakery and dairy purchase,445.87,Food & Dining
+2026-10-17,Diagnostic laboratory test,1540.48,Healthcare
+2026-10-17,Household items - online marketplace,646.32,Shopping
+2026-10-17,Movie tickets,486.67,Entertainment
+2026-10-17,Personal accessories purchase,432.51,Shopping
+2026-10-18,Department store purchase,3662.04,Shopping
+2026-10-18,Food delivery order,749.39,Food & Dining
+2026-10-18,Monthly health insurance premium,1850.0,Healthcare
+2026-10-19,Doctor consultation,462.23,Healthcare
+2026-10-19,Fresh vegetables and fruits market,480.13,Food & Dining
+2026-10-19,Grocery store - weekly household shopping,1992.91,Food & Dining
+2026-10-20,Food delivery order,514.17,Food & Dining
+2026-10-20,Food delivery order,783.01,Food & Dining
+2026-10-20,Fresh vegetables and fruits market,548.64,Food & Dining
+2026-10-20,Grocery store - weekly household shopping,996.84,Food & Dining
+2026-10-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-10-20,Water utility bill,376.51,Bills & Utilities
+2026-10-21,Auto rickshaw fare,237.79,Transport
+2026-10-21,Department store purchase,670.88,Shopping
+2026-10-21,Doctor consultation,817.12,Healthcare
+2026-10-21,Exam preparation material,929.91,Education
+2026-10-21,Fresh vegetables and fruits market,792.87,Food & Dining
+2026-10-21,Gaming subscription,444.79,Entertainment
+2026-10-21,Grocery store - weekly household shopping,1676.05,Food & Dining
+2026-10-21,Salon and grooming,807.12,Personal Care
+2026-10-22,Books and stationery,932.98,Education
+2026-10-22,Fitness class payment,709.63,Personal Care
+2026-10-22,Lunch near office,232.33,Food & Dining
+2026-10-22,Supermarket household groceries,2422.4,Food & Dining
+2026-10-22,Weekend activity,877.5,Entertainment
+2026-10-23,Cafe coffee and snacks,243.54,Food & Dining
+2026-10-23,Event or concert ticket,1997.92,Entertainment
+2026-10-23,Event or concert ticket,1925.48,Entertainment
+2026-10-23,Fitness class payment,1075.41,Personal Care
+2026-10-23,Food delivery order,410.64,Food & Dining
+2026-10-23,Grocery store - weekly household shopping,2072.95,Food & Dining
+2026-10-23,Salon and grooming,323.49,Personal Care
+2026-10-24,Books and stationery,453.57,Education
+2026-10-24,Lunch near office,180.92,Food & Dining
+2026-10-25,Food delivery order,372.85,Food & Dining
+2026-10-25,Restaurant dinner,1110.93,Food & Dining
+2026-10-26,Footwear store purchase,4036.09,Shopping
+2026-10-26,Footwear store purchase,1575.3,Shopping
+2026-10-26,Salon and grooming,469.61,Personal Care
+2026-10-27,Auto rickshaw fare,210.63,Transport
+2026-10-27,Electronics accessories,1893.76,Shopping
+2026-10-27,Exam preparation material,376.36,Education
+2026-10-27,Fresh vegetables and fruits market,794.13,Food & Dining
+2026-10-27,Personal accessories purchase,981.73,Shopping
+2026-10-28,Bakery and dairy purchase,105.19,Food & Dining
+2026-10-28,Exam preparation material,1011.16,Education
+2026-10-28,Food delivery order,835.28,Food & Dining
+2026-10-28,Restaurant dinner,1630.09,Food & Dining
+2026-10-28,Vehicle parking fee,83.53,Transport
+2026-10-28,Vehicle parking fee,65.29,Transport
+2026-11-01,Fitness class payment,910.44,Personal Care
+2026-11-01,Household items - online marketplace,2577.43,Shopping
+2026-11-01,Metro card recharge,478.57,Transport
+2026-11-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-11-02,Bakery and dairy purchase,507.46,Food & Dining
+2026-11-02,Cooking gas cylinder,1032.59,Bills & Utilities
+2026-11-03,Bakery and dairy purchase,115.91,Food & Dining
+2026-11-03,Grocery store - weekly household shopping,1736.37,Food & Dining
+2026-11-03,House rent payment,15500.0,Housing
+2026-11-03,Online learning course subscription,984.02,Education
+2026-11-03,Restaurant dinner,1777.66,Food & Dining
+2026-11-03,Salon and grooming,458.2,Personal Care
+2026-11-04,Auto rickshaw fare,142.52,Transport
+2026-11-04,Cafe coffee and snacks,378.04,Food & Dining
+2026-11-04,Home maintenance supplies,853.37,Bills & Utilities
+2026-11-04,Online clothing purchase,4255.83,Shopping
+2026-11-04,Restaurant dinner,1442.36,Food & Dining
+2026-11-05,Bakery and dairy purchase,486.9,Food & Dining
+2026-11-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-11-05,Online learning course subscription,1769.46,Education
+2026-11-05,Vehicle parking fee,144.74,Transport
+2026-11-05,Water utility bill,397.3,Bills & Utilities
+2026-11-06,Auto rickshaw fare,232.15,Transport
+2026-11-06,Bus pass recharge,260.79,Transport
+2026-11-06,Gaming subscription,475.73,Entertainment
+2026-11-06,Home maintenance supplies,1175.18,Bills & Utilities
+2026-11-07,Auto rickshaw fare,92.03,Transport
+2026-11-07,Doctor consultation,865.69,Healthcare
+2026-11-07,Metro card recharge,535.13,Transport
+2026-11-07,Mobile postpaid bill - Jio,399.0,Bills & Utilities
+2026-11-07,Personal accessories purchase,891.47,Shopping
+2026-11-07,Technical reference book,656.68,Education
+2026-11-07,Weekend activity,1043.88,Entertainment
+2026-11-08,Salon and grooming,354.62,Personal Care
+2026-11-09,Petrol pump payment,862.85,Transport
+2026-11-09,Urgent family travel booking,22400.0,Travel
+2026-11-10,Electricity bill payment,2019.0,Bills & Utilities
+2026-11-10,Grocery store - weekly household shopping,1720.42,Food & Dining
+2026-11-10,Weekend activity,712.46,Entertainment
+2026-11-11,Doctor consultation,423.96,Healthcare
+2026-11-11,Gaming subscription,536.73,Entertainment
+2026-11-11,Grocery store - weekly household shopping,1707.95,Food & Dining
+2026-11-11,Intercity train ticket,928.79,Travel
+2026-11-11,Skincare and toiletries,626.99,Personal Care
+2026-11-12,Dental care appointment,970.36,Healthcare
+2026-11-12,Movie tickets,368.83,Entertainment
+2026-11-12,Personal accessories purchase,1206.59,Shopping
+2026-11-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-11-12,Supermarket household groceries,2505.67,Food & Dining
+2026-11-12,Water utility bill,327.88,Bills & Utilities
+2026-11-13,Exam preparation material,518.94,Education
+2026-11-13,Fresh vegetables and fruits market,808.13,Food & Dining
+2026-11-13,Online learning course subscription,2074.95,Education
+2026-11-13,Vehicle parking fee,107.2,Transport
+2026-11-14,Department store purchase,3280.54,Shopping
+2026-11-14,Music subscription - Spotify,119.0,Entertainment
+2026-11-15,Bakery and dairy purchase,468.71,Food & Dining
+2026-11-15,Event or concert ticket,1315.27,Entertainment
+2026-11-15,Food delivery order,224.12,Food & Dining
+2026-11-15,Grocery store - weekly household shopping,1205.96,Food & Dining
+2026-11-15,Online learning course subscription,1812.42,Education
+2026-11-15,Online learning course subscription,977.86,Education
+2026-11-16,Cab ride - app-based taxi,159.68,Transport
+2026-11-16,Department store purchase,2415.74,Shopping
+2026-11-16,Pharmacy medicine purchase,819.56,Healthcare
+2026-11-17,Bus pass recharge,560.25,Transport
+2026-11-17,Cafe coffee and snacks,464.52,Food & Dining
+2026-11-17,Household items - online marketplace,2623.88,Shopping
+2026-11-18,Bakery and dairy purchase,398.99,Food & Dining
+2026-11-18,Bus pass recharge,359.43,Transport
+2026-11-18,Cafe coffee and snacks,387.27,Food & Dining
+2026-11-18,Diagnostic laboratory test,1444.91,Healthcare
+2026-11-18,Event or concert ticket,2280.22,Entertainment
+2026-11-18,Home maintenance supplies,730.5,Bills & Utilities
+2026-11-18,Metro card recharge,392.94,Transport
+2026-11-18,Monthly health insurance premium,1850.0,Healthcare
+2026-11-18,Online clothing purchase,4984.13,Shopping
+2026-11-18,Restaurant dinner,1011.51,Food & Dining
+2026-11-19,Bakery and dairy purchase,336.16,Food & Dining
+2026-11-19,Electronics accessories,1624.54,Shopping
+2026-11-19,Food delivery order,627.4,Food & Dining
+2026-11-19,Fresh vegetables and fruits market,368.45,Food & Dining
+2026-11-19,Metro card recharge,606.32,Transport
+2026-11-19,Personal accessories purchase,399.71,Shopping
+2026-11-20,Bus pass recharge,464.8,Transport
+2026-11-20,Electronics accessories,1384.44,Shopping
+2026-11-20,Lunch near office,121.39,Food & Dining
+2026-11-20,Online learning course subscription,1590.06,Education
+2026-11-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-11-21,Bakery and dairy purchase,249.16,Food & Dining
+2026-11-21,Diagnostic laboratory test,657.02,Healthcare
+2026-11-21,Fitness class payment,560.02,Personal Care
+2026-11-21,Gaming subscription,304.29,Entertainment
+2026-11-21,Online clothing purchase,3082.5,Shopping
+2026-11-21,Weekend activity,1038.48,Entertainment
+2026-11-22,Auto rickshaw fare,117.86,Transport
+2026-11-22,Doctor consultation,462.13,Healthcare
+2026-11-22,Pharmacy medicine purchase,196.0,Healthcare
+2026-11-22,Restaurant dinner,1777.77,Food & Dining
+2026-11-22,Vehicle parking fee,38.78,Transport
+2026-11-23,Books and stationery,341.48,Education
+2026-11-23,Bus pass recharge,472.91,Transport
+2026-11-23,Cafe coffee and snacks,402.84,Food & Dining
+2026-11-23,Event or concert ticket,645.76,Entertainment
+2026-11-25,Cooking gas cylinder,1142.91,Bills & Utilities
+2026-11-26,Department store purchase,1024.41,Shopping
+2026-11-26,Electronics accessories,683.87,Shopping
+2026-11-26,Movie tickets,575.46,Entertainment
+2026-11-26,Vehicle parking fee,124.12,Transport
+2026-11-26,Vehicle parking fee,42.74,Transport
+2026-11-27,Department store purchase,2706.93,Shopping
+2026-11-27,Pharmacy medicine purchase,842.77,Healthcare
+2026-11-27,Pharmacy medicine purchase,830.84,Healthcare
+2026-11-28,Food delivery order,368.25,Food & Dining
+2026-11-28,Footwear store purchase,3551.23,Shopping
+2026-11-28,Fresh vegetables and fruits market,755.08,Food & Dining
+2026-11-28,Fresh vegetables and fruits market,785.26,Food & Dining
+2026-11-28,Weekend trip expenses,3076.77,Travel
+2026-12-01,Electronics accessories,1318.28,Shopping
+2026-12-01,Household items - online marketplace,959.54,Shopping
+2026-12-01,Lunch near office,151.56,Food & Dining
+2026-12-01,Monthly salary credit - Northstar Technologies,68500.0,Income
+2026-12-01,Petrol pump payment,1653.32,Transport
+2026-12-02,Exam preparation material,564.82,Education
+2026-12-02,Food delivery order,489.69,Food & Dining
+2026-12-02,Weekend trip expenses,1500.82,Travel
+2026-12-03,Fresh vegetables and fruits market,321.93,Food & Dining
+2026-12-03,House rent payment,15500.0,Housing
+2026-12-03,Supermarket household groceries,2155.13,Food & Dining
+2026-12-03,Vehicle parking fee,108.4,Transport
+2026-12-04,Pharmacy medicine purchase,570.83,Healthcare
+2026-12-05,Books and stationery,763.05,Education
+2026-12-05,Footwear store purchase,1556.42,Shopping
+2026-12-05,Grocery store - weekly household shopping,2030.74,Food & Dining
+2026-12-05,Home broadband bill - Airtel,999.0,Bills & Utilities
+2026-12-05,Supermarket household groceries,1942.43,Food & Dining
+2026-12-05,Weekend activity,594.16,Entertainment
+2026-12-06,Books and stationery,646.24,Education
+2026-12-06,Cafe coffee and snacks,355.81,Food & Dining
+2026-12-06,Food delivery order,374.41,Food & Dining
+2026-12-06,Freelance website project payment,8778.0,Income
+2026-12-06,Grocery store - weekly household shopping,2115.86,Food & Dining
+2026-12-06,Petrol pump payment,1627.49,Transport
+2026-12-07,Books and stationery,564.23,Education
+2026-12-07,Cafe coffee and snacks,434.19,Food & Dining
+2026-12-07,Food delivery order,911.5,Food & Dining
+2026-12-07,Mobile postpaid bill - Jio,399.0,Bills & Utilities
+2026-12-08,Cab ride - app-based taxi,353.15,Transport
+2026-12-08,Cafe coffee and snacks,363.69,Food & Dining
+2026-12-08,Department store purchase,2064.35,Shopping
+2026-12-08,Household items - online marketplace,2146.71,Shopping
+2026-12-08,Online learning course subscription,1725.11,Education
+2026-12-09,Auto rickshaw fare,85.56,Transport
+2026-12-09,Bakery and dairy purchase,245.94,Food & Dining
+2026-12-09,Food delivery order,829.46,Food & Dining
+2026-12-09,Hotel booking,2214.26,Travel
+2026-12-09,Online learning course subscription,1318.83,Education
+2026-12-10,Electricity bill payment,1426.0,Bills & Utilities
+2026-12-11,Exam preparation material,743.86,Education
+2026-12-11,Fresh vegetables and fruits market,551.9,Food & Dining
+2026-12-11,Lunch near office,234.74,Food & Dining
+2026-12-11,Salon and grooming,887.38,Personal Care
+2026-12-11,Supermarket household groceries,2521.2,Food & Dining
+2026-12-11,Water utility bill,280.22,Bills & Utilities
+2026-12-12,Cafe coffee and snacks,421.08,Food & Dining
+2026-12-12,Electronics accessories,1516.72,Shopping
+2026-12-12,Food delivery order,789.16,Food & Dining
+2026-12-12,Large annual insurance payment,19800.0,Healthcare
+2026-12-12,Restaurant dinner,1093.35,Food & Dining
+2026-12-12,Streaming subscription - Netflix,649.0,Entertainment
+2026-12-13,Cafe coffee and snacks,283.71,Food & Dining
+2026-12-13,Cooking gas cylinder,953.61,Bills & Utilities
+2026-12-13,Diagnostic laboratory test,879.36,Healthcare
+2026-12-13,Event or concert ticket,1888.38,Entertainment
+2026-12-14,Fitness class payment,1133.73,Personal Care
+2026-12-14,Fresh vegetables and fruits market,646.67,Food & Dining
+2026-12-14,Music subscription - Spotify,119.0,Entertainment
+2026-12-14,Petrol pump payment,1051.13,Transport
+2026-12-14,Vehicle parking fee,49.35,Transport
+2026-12-15,Footwear store purchase,2314.95,Shopping
+2026-12-15,Technical reference book,679.88,Education
+2026-12-16,Auto rickshaw fare,156.23,Transport
+2026-12-16,Books and stationery,746.66,Education
+2026-12-16,Exam preparation material,445.06,Education
+2026-12-16,Fresh vegetables and fruits market,743.95,Food & Dining
+2026-12-16,Grocery store - weekly household shopping,923.74,Food & Dining
+2026-12-16,Intercity train ticket,832.93,Travel
+2026-12-16,Movie tickets,588.91,Entertainment
+2026-12-16,Vehicle parking fee,134.25,Transport
+2026-12-17,Cafe coffee and snacks,308.18,Food & Dining
+2026-12-17,Diagnostic laboratory test,544.13,Healthcare
+2026-12-17,Electronics accessories,521.3,Shopping
+2026-12-17,Exam preparation material,748.17,Education
+2026-12-17,Food delivery order,893.39,Food & Dining
+2026-12-17,Gaming subscription,448.28,Entertainment
+2026-12-17,Petrol pump payment,1298.16,Transport
+2026-12-17,Weekend activity,1157.67,Entertainment
+2026-12-18,Cab ride - app-based taxi,339.01,Transport
+2026-12-18,Exam preparation material,771.75,Education
+2026-12-18,Fresh vegetables and fruits market,801.51,Food & Dining
+2026-12-18,Gaming subscription,561.52,Entertainment
+2026-12-18,Home maintenance supplies,1156.71,Bills & Utilities
+2026-12-18,Lunch near office,195.66,Food & Dining
+2026-12-18,Monthly health insurance premium,1850.0,Healthcare
+2026-12-18,Vehicle parking fee,101.98,Transport
+2026-12-18,Vehicle parking fee,60.44,Transport
+2026-12-19,Cab ride - app-based taxi,592.46,Transport
+2026-12-19,Cab ride - app-based taxi,420.17,Transport
+2026-12-19,Food delivery order,510.45,Food & Dining
+2026-12-19,Grocery store - weekly household shopping,848.22,Food & Dining
+2026-12-19,Lunch near office,220.17,Food & Dining
+2026-12-19,Restaurant dinner,1221.4,Food & Dining
+2026-12-20,Bakery and dairy purchase,487.39,Food & Dining
+2026-12-20,SIP mutual fund contribution,3000.0,Savings & Investments
+2026-12-21,Home maintenance supplies,1169.24,Bills & Utilities
+2026-12-21,Movie tickets,396.44,Entertainment
+2026-12-21,Personal accessories purchase,373.85,Shopping
+2026-12-22,Auto rickshaw fare,166.26,Transport
+2026-12-22,Bakery and dairy purchase,265.36,Food & Dining
+2026-12-22,Cab ride - app-based taxi,573.15,Transport
+2026-12-22,Exam preparation material,259.1,Education
+2026-12-22,Gaming subscription,445.08,Entertainment
+2026-12-22,Grocery store - weekly household shopping,2040.3,Food & Dining
+2026-12-22,Metro card recharge,246.59,Transport
+2026-12-23,Cafe coffee and snacks,280.77,Food & Dining
+2026-12-23,Food delivery order,641.69,Food & Dining
+2026-12-23,Household items - online marketplace,1526.36,Shopping
+2026-12-23,Weekend activity,1177.68,Entertainment
+2026-12-24,Food delivery order,353.43,Food & Dining
+2026-12-24,Fresh vegetables and fruits market,615.42,Food & Dining
+2026-12-24,Household items - online marketplace,632.32,Shopping
+2026-12-24,Weekend activity,582.99,Entertainment

@@ -146,12 +146,29 @@ def explain_predictions_agent(df, api_key: str = None):
             temperature=0.2,
         )
 
-        prompt = f"""You are a personal finance expert. Analyze the following expense predictions for next month and explain key trends, high-risk growth areas, and expected variations:
+        prompt = f"""You are FinPilot, an AI personal finance assistant.
 
-Prediction Data:
+Analyze the following statistical predictions of next month's consumption expenses.
+
+Prediction Data (Indian Rupees):
 {predictions}
 
-Provide a clear, professional breakdown in Markdown format without using emojis."""
+Explain:
+- Which categories are expected to have the highest spending.
+- Which categories show significant variation.
+- Which spending areas deserve attention.
+- Practical ways to manage expected expenses.
+
+Important:
+- All amounts are in Indian Rupees (INR).
+- Format currency using ₹.
+- Never use $ or USD.
+- These are statistical estimates, not guaranteed outcomes.
+- Do not invent financial figures.
+- Explain confidence levels and limitations.
+
+Provide a clear professional response in Markdown.
+"""
 
         res = llm.invoke(prompt)
         raw_content = getattr(res, "content", str(res))
@@ -160,17 +177,48 @@ Provide a clear, professional breakdown in Markdown format without using emojis.
         return f"Error generating forecast explanation: {str(e)}"
 
 
+
 def generate_savings_recommendations(df, api_key: str = None, budgets: dict = None):
     """
-    Uses Gemini LLM to generate personalized savings advice based on transaction history and budgets.
+    Generates personalized savings recommendations using monthly
+    consumption averages and user-provided category budgets.
     """
     try:
         key = api_key or os.getenv("GOOGLE_API_KEY")
         if not key:
             return "Please provide a Google Gemini API Key."
 
-        expenses_df = df[df['Category'] != 'Income']
-        category_totals = expenses_df.groupby('Category')['Amount'].sum().to_dict()
+        if df is None or df.empty:
+            return "No transaction data available."
+
+        expenses_df = df[
+            ~df["Category"].isin(["Income", "Savings & Investments"])
+        ].copy()
+
+        if expenses_df.empty:
+            return "No consumption expense data available."
+
+        expenses_df["Month"] = expenses_df["Date"].dt.to_period("M")
+
+        # Exclude the latest month if it is incomplete
+        latest_date = expenses_df["Date"].max()
+        latest_month = latest_date.to_period("M")
+
+        if latest_date.date() < latest_month.end_time.date():
+            expenses_df = expenses_df[
+                expenses_df["Month"] < latest_month
+            ]
+
+        if expenses_df.empty:
+            return "Not enough complete monthly data for recommendations."
+
+        monthly_category = (
+            expenses_df.groupby(["Month", "Category"])["Amount"]
+            .sum()
+            .unstack(fill_value=0.0)
+        )
+
+        monthly_averages = monthly_category.mean().round(2).to_dict()
 
         llm = ChatGoogleGenerativeAI(
             model="gemini-3.5-flash-lite",
@@ -178,76 +226,152 @@ def generate_savings_recommendations(df, api_key: str = None, budgets: dict = No
             temperature=0.3,
         )
 
-        prompt = f"""You are a personal finance advisor. Analyze the user's spending habits and current category budget limits, then provide 3 to 5 concrete, actionable strategies to reduce expenses and increase monthly savings.
+        prompt = f"""You are FinPilot, an AI personal finance assistant.
 
-Category Totals Spent:
-{category_totals}
+Analyze the user's average monthly consumption spending and monthly category budget limits.
 
-Category Budget Limits:
+Average Monthly Category Spending (INR):
+{monthly_averages}
+
+Monthly Category Budget Limits (INR):
 {budgets}
 
-Provide recommendations in clean Markdown format with bold text, bullet points, and specific dollar figures. Do not use any emojis."""
+Data is based on {len(monthly_category)} complete months.
+
+Instructions:
+- Identify categories where average monthly spending exceeds the budget.
+- Suggest 3 to 5 practical ways to reduce unnecessary expenses.
+- Prioritize the categories with the greatest potential savings.
+- Use only figures supported by the provided data.
+- Do not treat investments as consumption expenses.
+- Do not invent transactions or financial facts.
+- Format all currency amounts in Indian Rupees using ₹.
+- Never use dollar signs or USD.
+- Use clear Markdown formatting.
+- Do not guarantee investment returns.
+"""
 
         res = llm.invoke(prompt)
         raw_content = getattr(res, "content", str(res))
         return extract_text_content(raw_content)
+
     except Exception as e:
         return f"Error generating savings advice: {str(e)}"
+
+#     """
+#     Uses Gemini LLM to generate personalized savings advice based on transaction history and budgets.
+#     """
+#     try:
+#         key = api_key or os.getenv("GOOGLE_API_KEY")
+#         if not key:
+#             return "Please provide a Google Gemini API Key."
+
+#         expenses_df = df[df['Category'] != 'Income']
+#         category_totals = expenses_df.groupby('Category')['Amount'].sum().to_dict()
+
+#         llm = ChatGoogleGenerativeAI(
+#             model="gemini-3.5-flash-lite",
+#             google_api_key=key,
+#             temperature=0.3,
+#         )
+
+#         prompt = f"""You are a personal finance advisor. Analyze the user's spending habits and current category budget limits, then provide 3 to 5 concrete, actionable strategies to reduce expenses and increase monthly savings.
+
+# Category Totals Spent:
+# {category_totals}
+
+# Category Budget Limits:
+# {budgets}
+
+# Provide recommendations in clean Markdown format with bold text, bullet points, and specific dollar figures. Do not use any emojis."""
+
+#         res = llm.invoke(prompt)
+#         raw_content = getattr(res, "content", str(res))
+#         return extract_text_content(raw_content)
+#     except Exception as e:
+#         return f"Error generating savings advice: {str(e)}"
+
 
 
 def calculate_statistical_predictions(df):
     """
-    Performs a baseline statistical prediction for next month's expenses per category.
-    Uses weighted exponential smoothing over recent months:
-      - 3+ months of data: 50% last month, 30% prev month, 20% two months ago.
-      - 2 months of data: 70% last month, 30% prev month.
-      - 1 month of data: repeat last month.
+    Predicts next month's consumption expenses by category.
 
-    Returns:
-        dict: {category: {historical_mean, last_month, predicted, std_dev, confidence}}
+    Uses weighted averages of recent complete months:
+    - 3+ months: 50% latest, 30% previous, 20% third previous.
+    - 2 months: 70% latest, 30% previous.
+    - 1 month: repeats the latest month.
+
+    Excludes income, investment contributions, and incomplete months.
     """
-    import pandas as pd
-
     if df is None or df.empty:
         return {}
 
-    expenses_df = df[df["Category"] != "Income"].copy()
+    expenses_df = df[
+        ~df["Category"].isin(["Income", "Savings & Investments"])
+    ].copy()
+
     if expenses_df.empty:
         return {}
 
     expenses_df["Month"] = expenses_df["Date"].dt.to_period("M")
+
+    # Identify and exclude the latest incomplete month
+    latest_date = expenses_df["Date"].max()
+    latest_month = latest_date.to_period("M")
+
+    if latest_date.date() < latest_month.end_time.date():
+        expenses_df = expenses_df[
+            expenses_df["Month"] < latest_month
+        ]
+
+    if expenses_df.empty:
+        return {}
+
     monthly_cat = (
         expenses_df.groupby(["Month", "Category"])["Amount"]
         .sum()
         .unstack(fill_value=0.0)
+        .sort_index()
     )
 
     num_months = len(monthly_cat)
-    if num_months == 0:
-        return {}
 
     predictions = {}
+
     for cat in monthly_cat.columns:
-        series = monthly_cat[cat].values
+        series = monthly_cat[cat].to_numpy(dtype=float)
 
         if num_months == 1:
             pred_amount = series[-1]
-            confidence = "Low (only 1 month of data)"
-        elif num_months == 2:
-            pred_amount = series[-1] * 0.7 + series[-2] * 0.3
-            confidence = "Medium-Low (2 months of data)"
-        else:
-            pred_amount = series[-1] * 0.5 + series[-2] * 0.3 + series[-3] * 0.2
-            confidence = "Medium (last 3 months weighted trend)"
+            confidence = "Low (only 1 complete month of data)"
 
-        std_dev = float(np.std(series)) if len(series) > 1 else 0.0
+        elif num_months == 2:
+            pred_amount = (
+                series[-1] * 0.7 + series[-2] * 0.3
+            )
+            confidence = "Medium-Low (2 complete months of data)"
+
+        else:
+            pred_amount = (
+                series[-1] * 0.5
+                + series[-2] * 0.3
+                + series[-3] * 0.2
+            )
+            confidence = "Medium (last 3 complete months weighted trend)"
+
+        std_dev = (
+            float(np.std(series))
+            if len(series) > 1 else 0.0
+        )
 
         predictions[cat] = {
             "historical_mean": float(np.mean(series)),
-            "last_month":      float(series[-1]),
-            "predicted":       float(max(0.0, pred_amount)),
-            "std_dev":         std_dev,
-            "confidence":      confidence,
+            "last_month": float(series[-1]),
+            "predicted": float(max(0.0, pred_amount)),
+            "std_dev": std_dev,
+            "confidence": confidence,
         }
 
     return predictions
+
